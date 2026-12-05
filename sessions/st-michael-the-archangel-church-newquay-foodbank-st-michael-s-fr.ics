@@ -27,10 +27,10 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr@near-h
  ere
-DTSTAMP:20261204T030808Z
+DTSTAMP:20261205T103843Z
 SUMMARY:Newquay Foodbank (St Michael's)
-DTSTART;TZID=Europe/London:20261204T113000
-DTEND;TZID=Europe/London:20261204T140000
+DTSTART;TZID=Europe/London:20261211T113000
+DTEND;TZID=Europe/London:20261211T140000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 LOCATION:St Michael the Archangel Church\, St Michael's Road\, Newquay\, TR
  7 1RA

@@ -1,4 +1,4 @@
-Near Here builder v0.5 - build date 2026-12-04
+Near Here builder v0.5 - build date 2026-12-05
 Calendars run until: 23 Jul 2027
 Sessions in the sheet (not paused): 41 from 5 sources
 Published to calendars: 32
@@ -6,7 +6,7 @@ Held back for fixing: 9 (10 problems)
 Venue and area warnings: 1 (postcodes checked with postcodes.io)
 Field completeness (10 key fields, 'Not stated' counts as missing): 96%
 Sessions where term-time is known (Yes/No): 4 of 41
-Sessions verified in the last 30 days: 41 of 41
+Sessions verified in the last 30 days: 30 of 41
 Zones with live calendars: Crantock, St Columb Minor, Town centre
 Areas placed on the map for the postcode finder: 6 of 6
 Area pages written: 3; single-session calendar files: 32

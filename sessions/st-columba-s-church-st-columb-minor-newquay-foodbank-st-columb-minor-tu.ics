@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:st-columba-s-church-st-columb-minor-newquay-foodbank-st-columb-minor-tu
  @near-here
-DTSTAMP:20261204T030808Z
+DTSTAMP:20261205T103843Z
 SUMMARY:Newquay Foodbank (St Columb Minor)
 DTSTART;TZID=Europe/London:20261208T100000
 DTEND;TZID=Europe/London:20261208T120000
