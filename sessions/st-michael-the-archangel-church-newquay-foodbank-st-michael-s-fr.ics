@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.5//EN
+PRODID:-//Near Here//Builder v0.6//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Newquay Foodbank (St Michael's)
@@ -27,11 +27,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr@near-h
  ere
-DTSTAMP:20261206T101905Z
+DTSTAMP:20261207T074550Z
 SUMMARY:Newquay Foodbank (St Michael's)
 DTSTART;TZID=Europe/London:20261211T113000
 DTEND;TZID=Europe/London:20261211T140000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
+EXDATE;TZID=Europe/London:20261225T113000
+EXDATE;TZID=Europe/London:20270101T113000
 LOCATION:St Michael the Archangel Church\, St Michael's Road\, Newquay\, TR
  7 1RA
 DESCRIPTION:Who it's for: Everyone\nCost: Free (voucher needed)\nHow to joi

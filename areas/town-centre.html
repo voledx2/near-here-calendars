@@ -17,6 +17,8 @@ a{color:var(--accent)}
 .meta{color:var(--muted);font-size:.92rem;margin:.1rem 0}
 .tag{display:inline-block;background:var(--soft);border-radius:999px;padding:1px 10px;font-size:.82rem;margin-right:4px}
 .note{color:var(--warn);font-size:.9rem}
+.boxtitle{margin:0 0 .3rem;font-size:1.1rem}
+.daynav a{display:inline-block;padding:4px 2px}
 label{font-weight:600;display:block;margin-bottom:6px}
 input[type=text],select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:100%;max-width:320px;background:#fff;color:var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -29,8 +31,10 @@ table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid 
 footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:12px}
 </style></head><body><main><p class="small"><a href="../index.html">← Find another area</a></p>
 <h1>Town centre: regular sessions</h1>
-<p class="lede">27 regular sessions in the Town centre area of Newquay. Add them to your phone's calendar once and they stay up to date by themselves.</p>
+<p class="lede">27 regular sessions in the Town centre area of Newquay.</p>
 <div class="card">
+<h2 class="boxtitle">Add all of them to your calendar</h2>
+<p class="small">One tap adds every session below, and new or changed sessions then appear by themselves. To add just one session, use 'Add only this session' under it instead.</p>
 <label for="aud">Which sessions?</label>
 <select id="aud"><option value="town-centre-everything.ics">All sessions (27)</option><option value="town-centre-adults.ics">Adults (1)</option><option value="town-centre-children-and-teens.ics">Children and teens (3)</option><option value="town-centre-everyone.ics">Everyone (6)</option><option value="town-centre-families-and-under-5s.ics">Families and under 5s (2)</option><option value="town-centre-older-people.ics">Older people (14)</option><option value="town-centre-teens-and-adults.ics">Teens and adults (1)</option></select>
 <div class="btns">
@@ -39,229 +43,231 @@ footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:12px}
 <a class="btn" id="b-outlook" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everything.ics&name=Near%20Here%20-%20Town%20centre%20-%20Everything" rel="noopener">Outlook</a>
 <button class="btn alt" id="b-copy" type="button">Copy link</button>
 </div>
-<p class="small" id="copied" aria-live="polite">Android phones: use 'Google Calendar' on a computer or in your phone's browser, then turn the calendar on in the Google Calendar app. Times are UK time.</p>
+<p class="small" id="copied" aria-live="polite">Android: tap 'Google Calendar'; if asked, sign in to Google and tap 'Add'. Times are UK time.</p>
 </div>
-<h2>Mondays</h2><div class="card" data-aud="Children and teens">
+<p class="small">Most organisers don't say whether their sessions run in school holidays. If in doubt, check with the venue. No sessions on Fri 25 Dec 2026 (Christmas Day), Fri 1 Jan 2027 (New Year&#x27;s Day).</p>
+<p class="small daynav">Jump to: <a href="#monday">Mon</a> · <a href="#tuesday">Tue</a> · <a href="#wednesday">Wed</a> · <a href="#thursday">Thu</a> · <a href="#friday">Fri</a> · <a href="#saturday">Sat</a> · <a href="#sunday">Sun</a></p>
+<h2 id="monday">Mondays</h2><div class="card" data-aud="Children and teens">
 <h3>Elevate Youth Theatre</h3>
-<p class="meta">16:15–18:15 · Every Monday · next: Mon 7 Dec</p>
+<p class="meta">4:15pm to 6:15pm · Every Monday · next: Mon 7 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Children and teens</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-elevate-youth-theatre-mo.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-elevate-youth-theatre-mo.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Adults">
 <h3>Georgia&#x27;s Voice (mental health support group)</h3>
-<p class="meta">18:30–20:00 · Every Monday · next: Mon 7 Dec</p>
+<p class="meta">6:30pm to 8pm · Every Monday · next: Mon 7 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Adults</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-georgia-s-voice-mental-health-support-group-mo.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
-</div><h2>Tuesdays</h2><div class="card" data-aud="Families and under 5s">
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-georgia-s-voice-mental-health-support-group-mo.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
+</div><h2 id="tuesday">Tuesdays</h2><div class="card" data-aud="Families and under 5s">
 <h3>Story-Time (stories, rhymes and crafts)</h3>
-<p class="meta">10:00–10:30 · Every Tuesday · next: Tue 8 Dec</p>
+<p class="meta">10am to 10:30am · Every Tuesday · next: Tue 8 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Families and under 5s</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Just turn up</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-story-time-stories-rhymes-and-crafts-tu.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
+<p class="meta">How to join: Just turn up</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-story-time-stories-rhymes-and-crafts-tu.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>Technology and Tea</h3>
-<p class="meta">10:00–11:00 · Every Tuesday · next: Tue 8 Dec</p>
+<p class="meta">10am to 11am · Every Tuesday · next: Tue 8 Dec</p>
 <p class="meta">Govenek Community Hub (Age UK Cornwall), <a href="https://www.openstreetmap.org/search?query=TR7%201JR">TR7 1JR</a></p>
 <p><span class="tag">Older people</span><span class="tag">£5</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-technology-and-tea-tu.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-technology-and-tea-tu.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>Knit and Natter</h3>
-<p class="meta">13:00–14:30 · Every Tuesday · next: Tue 8 Dec</p>
+<p class="meta">1pm to 2:30pm · Every Tuesday · next: Tue 8 Dec</p>
 <p class="meta">Govenek Community Hub (Age UK Cornwall), <a href="https://www.openstreetmap.org/search?query=TR7%201JR">TR7 1JR</a></p>
 <p><span class="tag">Older people</span><span class="tag">£5</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-knit-and-natter-tu.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-knit-and-natter-tu.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Everyone">
 <h3>Community Showers (Tuesday)</h3>
-<p class="meta">14:00–15:00 · Every Tuesday · next: Tue 8 Dec</p>
+<p class="meta">2pm to 3pm · Every Tuesday · next: Tue 8 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Free</span></p>
-<p class="meta">How to join: Just turn up</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-community-showers-tuesday-tu.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Just turn up</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-community-showers-tuesday-tu.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Children and teens">
 <h3>Lego Club (4-11 years)</h3>
-<p class="meta">15:30–16:30 · Every Tuesday · next: Tue 8 Dec</p>
+<p class="meta">3:30pm to 4:30pm · Every Tuesday · next: Tue 8 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Children and teens</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Just turn up</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-lego-club-4-11-years-tu.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
-</div><h2>Wednesdays</h2><div class="card" data-aud="Older people">
+<p class="meta">How to join: Just turn up</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-lego-club-4-11-years-tu.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
+</div><h2 id="wednesday">Wednesdays</h2><div class="card" data-aud="Older people">
 <h3>u3a Bridge (Wednesday)</h3>
-<p class="meta">14:00–16:00 · Every Wednesday · next: Wed 9 Dec</p>
+<p class="meta">2pm to 4pm · Every Wednesday · next: Wed 9 Dec</p>
 <p class="meta">The Lanherne, <a href="https://www.openstreetmap.org/search?query=TR7%202PZ">TR7 2PZ</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-lanherne-u3a-bridge-wednesday-we.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
-</div><h2>Thursdays</h2><div class="card" data-aud="Older people">
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-lanherne-u3a-bridge-wednesday-we.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
+</div><h2 id="thursday">Thursdays</h2><div class="card" data-aud="Older people">
 <h3>u3a Yoga Beginners</h3>
-<p class="meta">10:00–11:00 · Every Thursday · next: Thu 10 Dec</p>
+<p class="meta">10am to 11am · Every Thursday · next: Thu 10 Dec</p>
 <p class="meta">Heron Centre, <a href="https://www.openstreetmap.org/search?query=TR7%202LZ">TR7 2LZ</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/heron-centre-u3a-yoga-beginners-th.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/heron-centre-u3a-yoga-beginners-th.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>Memory Hub</h3>
-<p class="meta">10:00–11:30 · Every Thursday · next: Thu 10 Dec</p>
+<p class="meta">10am to 11:30am · Every Thursday · next: Thu 10 Dec</p>
 <p class="meta">Govenek Community Hub (Age UK Cornwall), <a href="https://www.openstreetmap.org/search?query=TR7%201JR">TR7 1JR</a></p>
 <p><span class="tag">Older people</span><span class="tag">£5</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-memory-hub-th.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-memory-hub-th.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>u3a Yoga Improvers</h3>
-<p class="meta">11:00–12:00 · Every Thursday · next: Thu 10 Dec</p>
+<p class="meta">11am to 12pm · Every Thursday · next: Thu 10 Dec</p>
 <p class="meta">Heron Centre, <a href="https://www.openstreetmap.org/search?query=TR7%202LZ">TR7 2LZ</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/heron-centre-u3a-yoga-improvers-th.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/heron-centre-u3a-yoga-improvers-th.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Everyone">
 <h3>Community Showers (Thursday)</h3>
-<p class="meta">11:30–12:30 · Every Thursday · next: Thu 10 Dec</p>
+<p class="meta">11:30am to 12:30pm · Every Thursday · next: Thu 10 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Free</span></p>
-<p class="meta">How to join: Just turn up</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-community-showers-thursday-th.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Just turn up</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-community-showers-thursday-th.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>Memory Cafe</h3>
-<p class="meta">14:00–16:00 · Every other Thursday · next: Thu 17 Dec</p>
+<p class="meta">2pm to 4pm · Every other Thursday · next: Thu 17 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Older people</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-memory-cafe-th.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
-</div><h2>Fridays</h2><div class="card" data-aud="Older people">
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-memory-cafe-th.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
+</div><h2 id="friday">Fridays</h2><div class="card" data-aud="Older people">
 <h3>Friday Club</h3>
-<p class="meta">10:00–14:00 · Every Friday · next: Fri 11 Dec</p>
+<p class="meta">10am to 2pm · Every Friday · next: Fri 11 Dec</p>
 <p class="meta">Govenek Community Hub (Age UK Cornwall), <a href="https://www.openstreetmap.org/search?query=TR7%201JR">TR7 1JR</a></p>
 <p><span class="tag">Older people</span><span class="tag">£11 plus refreshments</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-friday-club-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-friday-club-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Families and under 5s">
 <h3>Rhyme Time (songs and rhymes)</h3>
-<p class="meta">10:30–11:00 · Every Friday · next: Fri 11 Dec</p>
+<p class="meta">10:30am to 11am · Every Friday · next: Fri 11 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Families and under 5s</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Just turn up</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-rhyme-time-songs-and-rhymes-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
+<p class="meta">How to join: Just turn up</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-rhyme-time-songs-and-rhymes-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
 </div><div class="card" data-aud="Everyone">
 <h3>Newquay Foodbank (St Michael&#x27;s)</h3>
-<p class="meta">11:30–14:00 · Every Friday · next: Fri 11 Dec</p>
+<p class="meta">11:30am to 2pm · Every Friday · next: Fri 11 Dec</p>
 <p class="meta">St Michael the Archangel Church, <a href="https://www.openstreetmap.org/search?query=TR7%201RA">TR7 1RA</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Free (voucher needed)</span></p>
-<p class="meta">How to join: Referral needed</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.foodbank.org.uk/locations/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Referral needed</p>
+<div class="btns"><a class="btn small alt" href="../sessions/st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.foodbank.org.uk/locations/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>u3a Chess (1st Friday)</h3>
-<p class="meta">12:30–14:30 · 1st Friday of the month · next: Fri 1 Jan</p>
+<p class="meta">12:30pm to 2:30pm · 1st Friday of the month · next: Fri 5 Feb</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-chess-1st-friday-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-chess-1st-friday-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>u3a Chess (3rd Friday)</h3>
-<p class="meta">12:30–14:30 · 3rd Friday of the month · next: Fri 18 Dec</p>
+<p class="meta">12:30pm to 2:30pm · 3rd Friday of the month · next: Fri 18 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-chess-3rd-friday-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-chess-3rd-friday-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>Happy Voices</h3>
-<p class="meta">13:00–14:00 · Every Friday · next: Fri 11 Dec</p>
+<p class="meta">1pm to 2pm · Every Friday · next: Fri 11 Dec</p>
 <p class="meta">Govenek Community Hub (Age UK Cornwall), <a href="https://www.openstreetmap.org/search?query=TR7%201JR">TR7 1JR</a></p>
 <p><span class="tag">Older people</span><span class="tag">£5</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-happy-voices-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/govenek-community-hub-age-uk-cornwall-happy-voices-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>u3a Book Club</h3>
-<p class="meta">14:30–15:30 · Last Friday of the month · next: Fri 25 Dec</p>
+<p class="meta">2:30pm to 3:30pm · Last Friday of the month · next: Fri 29 Jan</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-book-club-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-u3a-book-club-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Older people">
 <h3>u3a Bridge (Friday evening)</h3>
-<p class="meta">18:30–20:30 · Every Friday · next: Fri 11 Dec</p>
+<p class="meta">6:30pm to 8:30pm · Every Friday · next: Fri 11 Dec</p>
 <p class="meta">Sandy Lodge Hotel, <a href="https://www.openstreetmap.org/search?query=TR7%202QY">TR7 2QY</a></p>
 <p><span class="tag">Older people</span><span class="tag">u3a membership</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/sandy-lodge-hotel-u3a-bridge-friday-evening-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/sandy-lodge-hotel-u3a-bridge-friday-evening-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div><div class="card" data-aud="Everyone">
 <h3>Fellowship Friday</h3>
-<p class="meta">19:00–21:00 · 2nd Friday of the month · next: Fri 11 Dec</p>
+<p class="meta">7pm to 9pm · 2nd Friday of the month · next: Fri 11 Dec</p>
 <p class="meta">The Oasis (Newquay Methodist Church), <a href="https://www.openstreetmap.org/search?query=TR7%201RW">TR7 1RW</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Cost not stated</span></p>
-<p class="meta">How to join: Not stated</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-fellowship-friday-fr.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
-</div><h2>Saturdays</h2><div class="card" data-aud="Everyone">
+<p class="meta">How to join: not stated, see where this came from</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-oasis-newquay-methodist-church-fellowship-friday-fr.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquaymethodist.org/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
+</div><h2 id="saturday">Saturdays</h2><div class="card" data-aud="Everyone">
 <h3>Chess Club (free tuition)</h3>
-<p class="meta">10:00–12:00 · Every Saturday · next: Sat 12 Dec</p>
+<p class="meta">10am to 12pm · Every Saturday · next: Sat 12 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Free</span></p>
 <p class="meta">How to join: Just turn up</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-chess-club-free-tuition-sa.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-chess-club-free-tuition-sa.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
 </div><div class="card" data-aud="Everyone">
 <h3>Board games</h3>
-<p class="meta">10:00–16:00 · Every Saturday · next: Sat 12 Dec</p>
+<p class="meta">10am to 4pm · Every Saturday · next: Sat 12 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Everyone</span><span class="tag">Free</span></p>
 <p class="meta">How to join: Just turn up</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-board-games-sa.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-board-games-sa.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
 </div><div class="card" data-aud="Children and teens">
 <h3>Lego Club (4-11 years, Saturday)</h3>
-<p class="meta">14:00–15:00 · Every Saturday · next: Sat 12 Dec</p>
+<p class="meta">2pm to 3pm · Every Saturday · next: Sat 12 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Children and teens</span><span class="tag">Free</span></p>
 <p class="meta">How to join: Just turn up</p><p class="meta">School term time only.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-lego-club-4-11-years-saturday-sa.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-lego-club-4-11-years-saturday-sa.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
 </div><div class="card" data-aud="Teens and adults">
 <h3>Crochet Club (12 years plus)</h3>
-<p class="meta">15:00–16:00 · Every Saturday · next: Sat 12 Dec</p>
+<p class="meta">3pm to 4pm · Every Saturday · next: Sat 12 Dec</p>
 <p class="meta">Newquay Library, <a href="https://www.openstreetmap.org/search?query=TR7%201BD">TR7 1BD</a></p>
 <p><span class="tag">Teens and adults</span><span class="tag">Free</span></p>
 <p class="meta">How to join: Just turn up</p>
-<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-crochet-club-12-years-plus-sa.ics">Add just this one</a>
-<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Source (checked 04 Nov 2026)</a></div>
-</div><h2>Sundays</h2><div class="card" data-aud="Older people">
+<div class="btns"><a class="btn small alt" href="../sessions/newquay-library-crochet-club-12-years-plus-sa.ics">Add only this session</a>
+<a class="btn small alt" href="https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay-library-and-information-service/" rel="noopener">Where this came from (checked 04 Nov 2026)</a></div>
+</div><h2 id="sunday">Sundays</h2><div class="card" data-aud="Older people">
 <h3>u3a Sunday Lunch</h3>
-<p class="meta">12:00–14:00 · 3rd Sunday of the month · next: Sun 20 Dec</p>
+<p class="meta">12pm to 2pm · 3rd Sunday of the month · next: Sun 20 Dec</p>
 <p class="meta">The Fort Inn, <a href="https://www.openstreetmap.org/search?query=TR7%201HA">TR7 1HA</a></p>
 <p><span class="tag">Older people</span><span class="tag">Pay for own meal</span></p>
-<p class="meta">How to join: Book ahead</p><p class="note">May not run in school holidays: check with the venue.</p>
-<div class="btns"><a class="btn small alt" href="../sessions/the-fort-inn-u3a-sunday-lunch-su.ics">Add just this one</a>
-<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Source (checked 16 Nov 2026)</a></div>
+<p class="meta">How to join: Book ahead</p>
+<div class="btns"><a class="btn small alt" href="../sessions/the-fort-inn-u3a-sunday-lunch-su.ics">Add only this session</a>
+<a class="btn small alt" href="https://newquay.u3asite.uk/groups-weekly-schedule/" rel="noopener">Where this came from (checked 16 Nov 2026)</a></div>
 </div>
-<footer class="small">Rebuilt every night from the Near Here Timetable Sheet; last built 06 Dec 2026. Every session links to where its details came from. Spotted a mistake? Tell the venue or the Near Here team.</footer></main><script>const L={"town-centre-everything.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-everything.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everything.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everything.ics&name=Near%20Here%20-%20Town%20centre%20-%20Everything", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-everything.ics"}, "town-centre-adults.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-adults.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-adults.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-adults.ics&name=Near%20Here%20-%20Town%20centre%20-%20Adults", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-adults.ics"}, "town-centre-children-and-teens.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-children-and-teens.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-children-and-teens.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-children-and-teens.ics&name=Near%20Here%20-%20Town%20centre%20-%20Children%20and%20teens", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-children-and-teens.ics"}, "town-centre-everyone.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-everyone.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everyone.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everyone.ics&name=Near%20Here%20-%20Town%20centre%20-%20Everyone", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-everyone.ics"}, "town-centre-families-and-under-5s.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-families-and-under-5s.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-families-and-under-5s.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-families-and-under-5s.ics&name=Near%20Here%20-%20Town%20centre%20-%20Families%20and%20under%205s", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-families-and-under-5s.ics"}, "town-centre-older-people.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-older-people.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-older-people.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-older-people.ics&name=Near%20Here%20-%20Town%20centre%20-%20Older%20people", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-older-people.ics"}, "town-centre-teens-and-adults.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-teens-and-adults.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-teens-and-adults.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-teens-and-adults.ics&name=Near%20Here%20-%20Town%20centre%20-%20Teens%20and%20adults", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-teens-and-adults.ics"}};const sel=document.getElementById('aud');
+<footer class="small">Rebuilt every night from the Near Here Timetable Sheet; last built 07 Dec 2026. Every session links to where its details came from. Spotted a mistake? Tell the venue or the Near Here team.</footer></main><script>const L={"town-centre-everything.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-everything.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everything.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everything.ics&name=Near%20Here%20-%20Town%20centre%20-%20Everything", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-everything.ics"}, "town-centre-adults.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-adults.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-adults.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-adults.ics&name=Near%20Here%20-%20Town%20centre%20-%20Adults", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-adults.ics"}, "town-centre-children-and-teens.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-children-and-teens.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-children-and-teens.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-children-and-teens.ics&name=Near%20Here%20-%20Town%20centre%20-%20Children%20and%20teens", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-children-and-teens.ics"}, "town-centre-everyone.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-everyone.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everyone.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-everyone.ics&name=Near%20Here%20-%20Town%20centre%20-%20Everyone", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-everyone.ics"}, "town-centre-families-and-under-5s.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-families-and-under-5s.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-families-and-under-5s.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-families-and-under-5s.ics&name=Near%20Here%20-%20Town%20centre%20-%20Families%20and%20under%205s", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-families-and-under-5s.ics"}, "town-centre-older-people.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-older-people.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-older-people.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-older-people.ics&name=Near%20Here%20-%20Town%20centre%20-%20Older%20people", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-older-people.ics"}, "town-centre-teens-and-adults.ics": {"apple": "webcal://voledx2.github.io/near-here-calendars/feeds/town-centre-teens-and-adults.ics", "google": "https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-teens-and-adults.ics", "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fvoledx2.github.io%2Fnear-here-calendars%2Ffeeds%2Ftown-centre-teens-and-adults.ics&name=Near%20Here%20-%20Town%20centre%20-%20Teens%20and%20adults", "https": "https://voledx2.github.io/near-here-calendars/feeds/town-centre-teens-and-adults.ics"}};const sel=document.getElementById('aud');
 function show(){const f=sel.value,l=L[f];document.getElementById('b-apple').href=l.apple;document.getElementById('b-google').href=l.google;document.getElementById('b-outlook').href=l.outlook;
 const aud=sel.options[sel.selectedIndex].text.replace(/ \(\d+\)$/,'');document.querySelectorAll('.card[data-aud]').forEach(c=>{c.hidden=!(aud==='All sessions'||c.dataset.aud===aud)});
-document.querySelectorAll('main h2').forEach(h=>{let n=h.nextElementSibling,any=false;while(n&&n.tagName!=='H2'&&n.tagName!=='FOOTER'){if(!n.hidden&&n.dataset.aud)any=true;n=n.nextElementSibling}h.hidden=!any})}
+document.querySelectorAll('main > h2').forEach(h=>{let n=h.nextElementSibling,any=false;while(n&&n.tagName!=='H2'&&n.tagName!=='FOOTER'){if(!n.hidden&&n.dataset.aud)any=true;n=n.nextElementSibling}h.hidden=!any})}
 sel.addEventListener('change',show);
 document.getElementById('b-copy').addEventListener('click',async()=>{const u=L[sel.value].https;const msg=document.getElementById('copied');
 try{await navigator.clipboard.writeText(u);msg.textContent='Link copied: '+u}catch(e){msg.textContent='Copy this link: '+u}});</script></body></html>
