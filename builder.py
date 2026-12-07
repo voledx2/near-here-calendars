@@ -1,5 +1,5 @@
 """
-Near Here calendars - builder script v0.5 (Week 8)
+Near Here calendars - builder script v0.6 (Week 9)
 
 Reads the Timetable Sheet (a local .xlsx file, or the Google Sheet's
 "Publish to web" .xlsx link), checks every row, sets problem rows aside,
@@ -43,6 +43,16 @@ New in v0.5 (Week 8):
   - QR codes are drawn as SVG by the 'segno' library; if it is missing the
     build still runs and simply skips the posters
   - the finder says 'under 1 km away' instead of 'about 0.0 km away'
+
+New in v0.6 (Week 9):
+  - optional 'Closures' tab (Date, Reason): a date entered once is removed from
+    every session that would fall on it, e.g. Christmas Day; area pages list the
+    closures; bad dates are listed as warnings
+  - area pages: a clear 'Add all N sessions' box and an 'Add only this session'
+    button on each session (in Week 8 a tester mixed the two up), jump links for
+    the days of the week, 12-hour times (e.g. 4:15pm), and one school-holidays
+    note at the top instead of a warning on every session
+  - posters use 12-hour times too
 """
 import csv
 import html
@@ -79,6 +89,8 @@ MIN_HORIZON_DAYS = 183  # series always run at least this far ahead of the build
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):([0-5]\d)$")
 POSTCODE_RE = re.compile(r"^[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}$", re.I)
 SITE = "https://voledx2.github.io/near-here-calendars/"
+CLOSURES = {}  # date -> reason, from the optional Closures tab; filled in by main()
+BUILD_DATE = [None]  # set by main(), so the pages only list closures still to come
 ROAD_COL = "If no sessions, send people to"
 
 
@@ -163,6 +175,14 @@ def lookup_postcodes(postcodes):
         return found
     except Exception:
         return None
+
+
+def pretty_time(hhmm):
+    """'16:15' -> '4:15pm', '10:00' -> '10am', '12:30' -> '12:30pm'."""
+    h, m = (int(x) for x in hhmm.split(":"))
+    suffix = "am" if h < 12 else "pm"
+    h12 = h % 12 or 12
+    return f"{h12}{suffix}" if m == 0 else f"{h12}:{m:02d}{suffix}"
 
 
 def first_on_or_after(start, weekday_name, rule, anchor=None):
@@ -266,6 +286,8 @@ def vevents(r, venue, term_parts, build_date, stamp, horizon):
     anchor = as_date(r.get(FIRST_DATE))
     start_t, end_t = as_time(r["Start"]).replace(":", "") + "00", as_time(r["End"]).replace(":", "") + "00"
     exdates = [as_date(p.strip()) for p in str(r.get("Cancelled dates") or "").split(",") if p.strip()]
+    # Closures (e.g. Christmas Day) apply to every session that falls on that weekday.
+    exdates = sorted(set(exdates) | {d for d in CLOSURES if d.strftime("%A") == day})
     # Keep each term part's position in the full list, so calendar IDs stay the same night after night.
     windows = [(0, max(build_date, anchor or build_date), horizon)]
     if r["Term-time only"] == "Yes":
@@ -320,7 +342,7 @@ END:VTIMEZONE""".split("\n")
 
 
 def write_feed(path, title, events):
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Near Here//Builder v0.5//EN", "CALSCALE:GREGORIAN",
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Near Here//Builder v0.6//EN", "CALSCALE:GREGORIAN",
              "METHOD:PUBLISH", f"X-WR-CALNAME:{ics_escape(title)}", f"X-WR-TIMEZONE:{TZ}",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"] + VTIMEZONE
     for ev in events:
@@ -348,6 +370,8 @@ a{color:var(--accent)}
 .meta{color:var(--muted);font-size:.92rem;margin:.1rem 0}
 .tag{display:inline-block;background:var(--soft);border-radius:999px;padding:1px 10px;font-size:.82rem;margin-right:4px}
 .note{color:var(--warn);font-size:.9rem}
+.boxtitle{margin:0 0 .3rem;font-size:1.1rem}
+.daynav a{display:inline-block;padding:4px 2px}
 label{font-weight:600;display:block;margin-bottom:6px}
 input[type=text],select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:100%;max-width:320px;background:#fff;color:var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -394,7 +418,7 @@ def next_dates(r, term_parts, build_date, horizon, count=1):
     """The next session date(s) on or after the build date, skipping cancelled dates and school holidays."""
     rule0 = PATTERN[r["How often"]]
     anchor = as_date(r.get(FIRST_DATE))
-    cancelled = {as_date(p.strip()) for p in str(r.get("Cancelled dates") or "").split(",") if p.strip()}
+    cancelled = {as_date(p.strip()) for p in str(r.get("Cancelled dates") or "").split(",") if p.strip()} | set(CLOSURES)
     windows = [(max(build_date, anchor or build_date), horizon)]
     if r["Term-time only"] == "Yes":
         windows = [(max(a, build_date), b) for a, b in term_parts if b >= build_date]
@@ -429,15 +453,13 @@ def area_page(zone, zone_feeds, sessions, built):
         todays = [s for s in sessions if s["day"] == day]
         if not todays:
             continue
-        cards.append(f'<h2>{day}s</h2>')
+        cards.append(f'<h2 id="{day.lower()}">{day}s</h2>')
         for s in sorted(todays, key=lambda x: x["start"]):
-            when = f'{s["start"]}–{s["end"]} · {html.escape(s["often"])}'
+            when = f'{pretty_time(s["start"])} to {pretty_time(s["end"])} · {html.escape(s["often"])}'
             nxt = f' · next: {s["next"]}' if s["next"] else ""
             term = ""
             if s["term"] == "Yes":
                 term = '<p class="meta">School term time only.</p>'
-            elif s["term"] == "Not stated":
-                term = '<p class="note">May not run in school holidays: check with the venue.</p>'
             place = html.escape(s["venue"])
             if s["postcode"]:
                 place += (f', <a href="https://www.openstreetmap.org/search?query={urllib.parse.quote(s["postcode"])}">'
@@ -447,14 +469,21 @@ def area_page(zone, zone_feeds, sessions, built):
 <p class="meta">{when}{nxt}</p>
 <p class="meta">{place}</p>
 <p><span class="tag">{html.escape(s["audience"])}</span><span class="tag">{html.escape(s["cost"])}</span></p>
-<p class="meta">How to join: {html.escape(s["join"])}</p>{term}
-<div class="btns"><a class="btn small alt" href="../sessions/{s["file"]}">Add just this one</a>
-<a class="btn small alt" href="{html.escape(s["source"])}" rel="noopener">Source (checked {s["checked"]})</a></div>
+<p class="meta">How to join: {html.escape(s["join"] if s["join"] != "Not stated" else "not stated, see where this came from")}</p>{term}
+<div class="btns"><a class="btn small alt" href="../sessions/{s["file"]}">Add only this session</a>
+<a class="btn small alt" href="{html.escape(s["source"])}" rel="noopener">Where this came from (checked {s["checked"]})</a></div>
 </div>''')
+    days_here = [d for d in DAYS if any(s["day"] == d for s in sessions)]
+    daynav = " · ".join(f'<a href="#{d.lower()}">{d[:3]}</a>' for d in days_here)
+    upcoming = sorted(d for d in CLOSURES if d >= (BUILD_DATE[0] or date.today()))
+    closed = (" No sessions on " + ", ".join(f'{d.strftime("%a %d %b %Y").replace(" 0", " ")} ({html.escape(CLOSURES[d])})'
+                                             for d in upcoming) + ".") if upcoming else ""
     inner = f'''<p class="small"><a href="../index.html">← Find another area</a></p>
 <h1>{html.escape(zone)}: regular sessions</h1>
-<p class="lede">{len(sessions)} regular sessions in the {html.escape(zone)} area of Newquay. Add them to your phone's calendar once and they stay up to date by themselves.</p>
+<p class="lede">{len(sessions)} regular sessions in the {html.escape(zone)} area of Newquay.</p>
 <div class="card">
+<h2 class="boxtitle">Add all of them to your calendar</h2>
+<p class="small">One tap adds every session below, and new or changed sessions then appear by themselves. To add just one session, use 'Add only this session' under it instead.</p>
 <label for="aud">Which sessions?</label>
 <select id="aud">{"".join(options)}</select>
 <div class="btns">
@@ -463,14 +492,16 @@ def area_page(zone, zone_feeds, sessions, built):
 <a class="btn" id="b-outlook" href="{links["outlook"]}" rel="noopener">Outlook</a>
 <button class="btn alt" id="b-copy" type="button">Copy link</button>
 </div>
-<p class="small" id="copied" aria-live="polite">Android phones: use 'Google Calendar' on a computer or in your phone's browser, then turn the calendar on in the Google Calendar app. Times are UK time.</p>
+<p class="small" id="copied" aria-live="polite">Android: tap 'Google Calendar'; if asked, sign in to Google and tap 'Add'. Times are UK time.</p>
 </div>
+<p class="small">Most organisers don't say whether their sessions run in school holidays. If in doubt, check with the venue.{closed}</p>
+<p class="small daynav">Jump to: {daynav}</p>
 {"".join(cards)}
 <footer class="small">Rebuilt every night from the Near Here Timetable Sheet; last built {built}. Every session links to where its details came from. Spotted a mistake? Tell the venue or the Near Here team.</footer>'''
     script = f'''const L={json.dumps(data)};const sel=document.getElementById('aud');
 function show(){{const f=sel.value,l=L[f];document.getElementById('b-apple').href=l.apple;document.getElementById('b-google').href=l.google;document.getElementById('b-outlook').href=l.outlook;
 const aud=sel.options[sel.selectedIndex].text.replace(/ \\(\\d+\\)$/,'');document.querySelectorAll('.card[data-aud]').forEach(c=>{{c.hidden=!(aud==='All sessions'||c.dataset.aud===aud)}});
-document.querySelectorAll('main h2').forEach(h=>{{let n=h.nextElementSibling,any=false;while(n&&n.tagName!=='H2'&&n.tagName!=='FOOTER'){{if(!n.hidden&&n.dataset.aud)any=true;n=n.nextElementSibling}}h.hidden=!any}})}}
+document.querySelectorAll('main > h2').forEach(h=>{{let n=h.nextElementSibling,any=false;while(n&&n.tagName!=='H2'&&n.tagName!=='FOOTER'){{if(!n.hidden&&n.dataset.aud)any=true;n=n.nextElementSibling}}h.hidden=!any}})}}
 sel.addEventListener('change',show);
 document.getElementById('b-copy').addEventListener('click',async()=>{{const u=L[sel.value].https;const msg=document.getElementById('copied');
 try{{await navigator.clipboard.writeText(u);msg.textContent='Link copied: '+u}}catch(e){{msg.textContent='Copy this link: '+u}}}});'''
@@ -585,7 +616,7 @@ def pick_examples(sessions, n=6):
     for s in sessions:
         if s not in chosen:
             chosen.append(s)
-    out = [f'{s["name"]}: {s["often"]}, {s["start"]}' for s in chosen[:n]]
+    out = [f'{s["name"]}: {s["often"]}, {pretty_time(s["start"])}' for s in chosen[:n]]
     if len(sessions) > n:
         out.append(f"and {len(sessions) - n} more")
     return out
@@ -605,7 +636,7 @@ def write_posters(outdir, zones_live, session_info, built):
         made.append((f"{slug(z)}.html", f"{z} ({len(ss)} sessions)"))
     items = [f"{z}: {len(session_info[z])} sessions" for z in zones_live]
     gen = poster_page("Regular clubs and groups near you", "Newquay and nearby villages", SITE, qr_svg(SITE),
-                      items + ["Type your postcode to find your nearest area"], "Areas with sessions so far:", built)
+                      items, "Areas with sessions so far (or type your postcode on the website):", built)
     (outdir / "posters" / "newquay.html").write_text(gen, encoding="utf-8")
     made.append(("newquay.html", "General poster (opens the postcode finder)"))
     rows = "".join(f'<li><a href="{f}">{html.escape(t)}</a></li>' for f, t in made)
@@ -642,6 +673,19 @@ def main():
 
     # Venue and area warnings (don't block publishing)
     warnings = []
+    # Closures tab (optional): a date entered once is removed from every session on that day.
+    BUILD_DATE[0] = build_date
+    CLOSURES.clear()
+    if "Closures" in wb.sheetnames:
+        for rown, c in read_table(wb["Closures"]):
+            raw, reason = c.get("Date"), str(c.get("Reason") or "Closed").strip()
+            if raw in (None, ""):
+                continue
+            d = as_date(raw)
+            if d:
+                CLOSURES[d] = reason
+            else:
+                warnings.append((f"Closures row {rown}", f"Date '{raw}' not understood", "Write it as DD/MM/YYYY, e.g. 25/12/2026"))
     used = {r.get("Venue") for _, r in rows}
     to_check = {v["postcode"] for n, v in venues.items() if n in used and v["postcode"]} | {pc for _, pc in zones if pc}
     where = lookup_postcodes(to_check)
@@ -730,7 +774,7 @@ def main():
                   for z in zone_names]
     placed = sum(1 for z in zones_json if z["lat"] is not None)
     summary = [
-        f"Near Here builder v0.5 - build date {build_date.isoformat()}",
+        f"Near Here builder v0.6 - build date {build_date.isoformat()}",
         f"Calendars run until: {horizon.strftime('%d %b %Y')}",
         f"Sessions in the sheet (not paused): {len(active)} from {sources} sources",
         f"Published to calendars: {len(ready)}",
@@ -740,6 +784,7 @@ def main():
         f"Sessions where term-time is known (Yes/No): {term_known} of {len(active)}",
         f"Sessions verified in the last 30 days: {fresh} of {len(active)}",
         f"Zones with live calendars: {', '.join(zones_live) or 'none'}",
+        f"Closure dates applied to all sessions: {', '.join(d.strftime('%d %b %Y') for d in sorted(CLOSURES)) or 'none'}",
         f"Areas placed on the map for the postcode finder: {placed} of {len(zones_json)}",
         f"Area pages written: {len(zones_live)}; single-session calendar files: {sum(len(v) for v in session_info.values())}",
         f"Printable QR posters: {posters}" + ("" if posters else " (segno not installed, posters skipped)"),
