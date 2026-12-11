@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-tuesday-tu@near-he
  re
-DTSTAMP:20261210T164847Z
+DTSTAMP:20261211T180639Z
 SUMMARY:Community Showers (Tuesday)
 DTSTART;TZID=Europe/London:20261215T140000
 DTEND;TZID=Europe/London:20261215T150000
