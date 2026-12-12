@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-story-time-stories-rhymes-and-crafts-tu@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Story-Time (stories\, rhymes and crafts)
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T103000
@@ -42,10 +42,10 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-rhyme-time-songs-and-rhymes-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Rhyme Time (songs and rhymes)
-DTSTART;TZID=Europe/London:20261211T103000
-DTEND;TZID=Europe/London:20261211T110000
+DTSTART;TZID=Europe/London:20261218T103000
+DTEND;TZID=Europe/London:20261218T110000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T103000
 EXDATE;TZID=Europe/London:20270101T103000

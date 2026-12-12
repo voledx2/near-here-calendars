@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-u3a-book-club-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Book Club
 DTSTART;TZID=Europe/London:20261225T143000
 DTEND;TZID=Europe/London:20261225T153000
@@ -42,7 +42,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-lanherne-u3a-bridge-wednesday-we@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Bridge (Wednesday)
 DTSTART;TZID=Europe/London:20261216T140000
 DTEND;TZID=Europe/London:20261216T160000
@@ -56,10 +56,10 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:sandy-lodge-hotel-u3a-bridge-friday-evening-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Bridge (Friday evening)
-DTSTART;TZID=Europe/London:20261211T183000
-DTEND;TZID=Europe/London:20261211T203000
+DTSTART;TZID=Europe/London:20261218T183000
+DTEND;TZID=Europe/London:20261218T203000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T183000
 EXDATE;TZID=Europe/London:20270101T183000
@@ -72,7 +72,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-1st-friday-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Chess (1st Friday)
 DTSTART;TZID=Europe/London:20270101T123000
 DTEND;TZID=Europe/London:20270101T143000
@@ -87,7 +87,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-3rd-friday-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Chess (3rd Friday)
 DTSTART;TZID=Europe/London:20261218T123000
 DTEND;TZID=Europe/London:20261218T143000
@@ -103,7 +103,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-fort-inn-u3a-sunday-lunch-su@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Sunday Lunch
 DTSTART;TZID=Europe/London:20261220T120000
 DTEND;TZID=Europe/London:20261220T140000
@@ -117,7 +117,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-beginners-th@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Yoga Beginners
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T110000
@@ -132,7 +132,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-improvers-th@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:u3a Yoga Improvers
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T120000
@@ -147,7 +147,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-technology-and-tea-tu@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Technology and Tea
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T110000
@@ -166,7 +166,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-knit-and-natter-tu@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Knit and Natter
 DTSTART;TZID=Europe/London:20261215T130000
 DTEND;TZID=Europe/London:20261215T143000
@@ -185,7 +185,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-memory-hub-th@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Memory Hub
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T113000
@@ -204,10 +204,10 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-friday-club-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Friday Club
-DTSTART;TZID=Europe/London:20261211T100000
-DTEND;TZID=Europe/London:20261211T140000
+DTSTART;TZID=Europe/London:20261218T100000
+DTEND;TZID=Europe/London:20261218T140000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T100000
 EXDATE;TZID=Europe/London:20270101T100000
@@ -225,10 +225,10 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-happy-voices-fr@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Happy Voices
-DTSTART;TZID=Europe/London:20261211T130000
-DTEND;TZID=Europe/London:20261211T140000
+DTSTART;TZID=Europe/London:20261218T130000
+DTEND;TZID=Europe/London:20261218T140000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T130000
 EXDATE;TZID=Europe/London:20270101T130000
@@ -246,7 +246,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-memory-cafe-th@near-here
-DTSTAMP:20261211T180639Z
+DTSTAMP:20261212T165120Z
 SUMMARY:Memory Cafe
 DTSTART;TZID=Europe/London:20261217T140000
 DTEND;TZID=Europe/London:20261217T160000
