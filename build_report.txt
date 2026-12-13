@@ -1,4 +1,4 @@
-Near Here builder v0.6 - build date 2026-12-12
+Near Here builder v0.6 - build date 2026-12-13
 Calendars run until: 23 Jul 2027
 Sessions in the sheet (not paused): 41 from 5 sources
 Published to calendars: 32
@@ -18,9 +18,9 @@ Feeds written:
   st-columb-minor-everything.ics  (3 calendar series)
   st-columb-minor-everyone.ics  (2 calendar series)
   st-columb-minor-older-people.ics  (1 calendar series)
-  town-centre-everything.ics  (31 calendar series)
+  town-centre-everything.ics  (30 calendar series)
   town-centre-adults.ics  (1 calendar series)
-  town-centre-children-and-teens.ics  (7 calendar series)
+  town-centre-children-and-teens.ics  (6 calendar series)
   town-centre-everyone.ics  (6 calendar series)
   town-centre-families-and-under-5s.ics  (2 calendar series)
   town-centre-older-people.ics  (14 calendar series)
