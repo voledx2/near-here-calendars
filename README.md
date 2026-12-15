@@ -27,7 +27,7 @@ Rows with a problem (a missing time, an unknown week of the month, a row not re-
 
 ## Android
 
-Google does not let a phone subscribe to a calendar from a link. On Android the area pages hide the 'iPhone or Mac' and 'Google Calendar' buttons and offer **Add all sessions to Google Calendar**, which adds a copy of every session in one tap (re-scan to refresh), plus steps for setting up the self-updating version from a computer.
+Google does not let a phone subscribe to a calendar from a link. The area pages show the same buttons to everyone; on Android phones only, a short note under them explains how to turn on 'Sync' for the calendar in the Google Calendar app, with a link to add the sessions as a calendar file as a last resort (a copy that does not update itself).
 
 ## Keeping it up to date
 
