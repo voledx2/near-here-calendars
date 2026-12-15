@@ -56,10 +56,9 @@ New in v0.6 (Week 9):
 
 New in v0.7 (Week 10):
   - Android phones: Google does not let a phone subscribe to a calendar from a
-    link, so on Android the area page hides the 'iPhone or Mac' and 'Google
-    Calendar' buttons and shows an Android box instead: one tap adds every
-    session (a copy that does not update itself), with short steps for setting
-    up the self-updating version from a computer and turning on Sync
+    link. The area pages keep the same buttons for everyone, and on Android a
+    short note under them explains the 'Sync' setting and offers a link that
+    adds every session as a calendar file (a copy that does not update itself)
 """
 import csv
 import html
@@ -374,6 +373,7 @@ a{color:var(--accent)}
 .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:.95rem;cursor:pointer;font-family:inherit}
 .btn.alt{background:var(--card);color:var(--accent)}
 [hidden]{display:none!important}
+.android-note{border-left:3px solid var(--accent);padding:6px 10px;margin-top:10px;background:var(--bg)}
 .btn.small{padding:6px 10px;font-size:.85rem}
 .meta{color:var(--muted);font-size:.92rem;margin:.1rem 0}
 .tag{display:inline-block;background:var(--soft);border-radius:999px;padding:1px 10px;font-size:.82rem;margin-right:4px}
@@ -494,19 +494,14 @@ def area_page(zone, zone_feeds, sessions, built):
 <p class="small">One tap adds every session below, and new or changed sessions then appear by themselves. To add just one session, use 'Add only this session' under it instead.</p>
 <label for="aud">Which sessions?</label>
 <select id="aud">{"".join(options)}</select>
-<div id="android" hidden>
-<p class="small"><strong>On an Android phone?</strong> Google doesn't let phones add a self-updating calendar from a link, so use this button instead:</p>
-<div class="btns"><a class="btn" id="b-android" href="{links["https"]}">Add all sessions to Google Calendar</a></div>
-<p class="small">Tap it, then tap 'Add to Calendar'. This adds a copy that doesn't update itself, so scan the poster again every few months to get any changes.</p>
-<p class="small">Want it to update itself? Tap 'Copy link', then on a computer open calendar.google.com, choose 'Other calendars', '+', 'From URL' and paste the link. Then, in the Google Calendar app on your phone, open Settings, tap the Near Here calendar and turn on 'Sync'.</p>
-</div>
 <div class="btns">
 <a class="btn" id="b-apple" href="{links["apple"]}">iPhone or Mac</a>
 <a class="btn" id="b-google" href="{links["google"]}" rel="noopener">Google Calendar</a>
 <a class="btn" id="b-outlook" href="{links["outlook"]}" rel="noopener">Outlook</a>
 <button class="btn alt" id="b-copy" type="button">Copy link</button>
 </div>
-<p class="small" id="copied" aria-live="polite">Times are UK time; your phone shows them in its own time zone.</p>
+<p class="small" id="copied" aria-live="polite">Android: tap 'Google Calendar'; if asked, sign in to Google and tap 'Add'. Times are UK time.</p>
+<p class="small android-note" id="android" hidden><strong>Android: sessions not showing?</strong> In the Google Calendar app, open Settings, tap the Near Here calendar and turn on 'Sync'. Still nothing? <a id="b-android" href="{links["https"]}">Tap here to add them as a calendar file</a> (this copy won't update itself, so scan again later for changes).</p>
 </div>
 <p class="small">Most organisers don't say whether their sessions run in school holidays. If in doubt, check with the venue.{closed}</p>
 <p class="small daynav">Jump to: {daynav}</p>
@@ -517,7 +512,7 @@ function show(){{const f=sel.value,l=L[f];document.getElementById('b-apple').hre
 const aud=sel.options[sel.selectedIndex].text.replace(/ \\(\\d+\\)$/,'');document.querySelectorAll('.card[data-aud]').forEach(c=>{{c.hidden=!(aud==='All sessions'||c.dataset.aud===aud)}});
 document.querySelectorAll('main > h2').forEach(h=>{{let n=h.nextElementSibling,any=false;while(n&&n.tagName!=='H2'&&n.tagName!=='FOOTER'){{if(!n.hidden&&n.dataset.aud)any=true;n=n.nextElementSibling}}h.hidden=!any}})}}
 sel.addEventListener('change',show);
-if(/Android/i.test(navigator.userAgent)){{document.getElementById('android').hidden=false;document.getElementById('b-apple').hidden=true;document.getElementById('b-google').hidden=true}}
+if(/Android/i.test(navigator.userAgent)){{document.getElementById('android').hidden=false}}
 document.getElementById('b-copy').addEventListener('click',async()=>{{const u=L[sel.value].https;const msg=document.getElementById('copied');
 try{{await navigator.clipboard.writeText(u);msg.textContent='Link copied: '+u}}catch(e){{msg.textContent='Copy this link: '+u}}}});'''
     return page(f"Near Here - {zone}", inner, script)
