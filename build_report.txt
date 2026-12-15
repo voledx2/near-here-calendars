@@ -1,27 +1,33 @@
-Near Here builder v0.7 - build date 2026-12-15
+Near Here builder v0.8 - build date 2026-12-15
 Calendars run until: 23 Jul 2027
-Sessions in the sheet (not paused): 41 from 5 sources
-Published to calendars: 32
-Held back for fixing: 9 (10 problems)
+Sessions in the sheet (not paused): 43 from 6 sources
+Published to calendars: 33
+Held back for fixing: 10 (11 problems)
 Venue and area warnings: 1 (postcodes checked with postcodes.io)
-Field completeness (10 key fields, 'Not stated' counts as missing): 96%
-Sessions where term-time is known (Yes/No): 4 of 41
-Sessions verified in the last 30 days: 41 of 41
+Field completeness (10 key fields, 'Not stated' counts as missing): 97%
+Sessions where term-time is known (Yes/No): 4 of 43
+Sessions verified in the last 30 days: 43 of 43
 Zones with live calendars: Crantock, St Columb Minor, Town centre
 Closure dates applied to all sessions: 25 Dec 2026, 01 Jan 2027
 Areas placed on the map for the postcode finder: 6 of 6
-Area pages written: 3; single-session calendar files: 32
+Area pages written: 3; single-session calendar files: 33
 Printable QR posters: 4
+Sessions with a FABRIC category: 43 of 43
+New sessions (added in the last 28 days) on the calendars: 1
+Areas with no sessions listed: Pentire, Porth, Quintrell Downs
+FABRIC categories with no sessions listed: Park & Green Space, Charity & Social Enterprise, Environment, Business
+Source pages watched: 6 (6 first read)
+Rows to re-check because their source page changed: 0
 Feeds written:
   crantock-everything.ics  (2 calendar series)
   crantock-older-people.ics  (2 calendar series)
   st-columb-minor-everything.ics  (3 calendar series)
   st-columb-minor-everyone.ics  (2 calendar series)
   st-columb-minor-older-people.ics  (1 calendar series)
-  town-centre-everything.ics  (30 calendar series)
+  town-centre-everything.ics  (31 calendar series)
   town-centre-adults.ics  (1 calendar series)
   town-centre-children-and-teens.ics  (6 calendar series)
-  town-centre-everyone.ics  (6 calendar series)
+  town-centre-everyone.ics  (7 calendar series)
   town-centre-families-and-under-5s.ics  (2 calendar series)
   town-centre-older-people.ics  (14 calendar series)
   town-centre-teens-and-adults.ics  (1 calendar series)

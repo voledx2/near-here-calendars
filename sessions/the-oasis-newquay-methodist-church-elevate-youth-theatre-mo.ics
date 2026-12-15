@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.7//EN
+PRODID:-//Near Here//Builder v0.8//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Elevate Youth Theatre
@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-elevate-youth-theatre-mo@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Elevate Youth Theatre
 DTSTART;TZID=Europe/London:20261221T161500
 DTEND;TZID=Europe/London:20261221T181500
@@ -35,10 +35,10 @@ EXDATE;TZID=Europe/London:20261221T161500
 EXDATE;TZID=Europe/London:20261228T161500
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Children and teens\nCost: Not stated\nHow to join
- : Not stated\nThe source doesn't say whether this runs in school holidays.
-  Check with the venue.\nSource: https://newquaymethodist.org/\nLast checke
- d: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Arts & Culture\nCost: N
+ ot stated\nHow to join: Not stated\nThe source doesn't say whether this ru
+ ns in school holidays. Check with the venue.\nSource: https://newquaymetho
+ dist.org/\nLast checked: 15 Dec 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.7//EN
+PRODID:-//Near Here//Builder v0.8//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Near Here - Town centre - Everything
@@ -26,39 +26,39 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-story-time-stories-rhymes-and-crafts-tu@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Story-Time (stories\, rhymes and crafts)
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T103000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270723T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Families and under 5s\nCost: Not stated\nHow to j
- oin: Just turn up\nThe source doesn't say whether this runs in school holi
- days. Check with the venue.\nSource: https://www.cornwall.gov.uk/libraries
- -museums-and-archives/libraries/your-local-library/newquay-library-and-vis
- itor-information-service/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Families and under 5s\nType: Family & Youth\nCost
+ : Free\nHow to join: Just turn up\nThe source doesn't say whether this run
+ s in school holidays. Check with the venue.\nSource: https://www.cornwall.
+ gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay
+ -library-and-visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-tu@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Lego Club (4-11 years)
 DTSTART;TZID=Europe/London:20261215T153000
 DTEND;TZID=Europe/London:20261215T163000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270723T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Children and teens\nCost: Not stated\nHow to join
- : Just turn up\nThe source doesn't say whether this runs in school holiday
- s. Check with the venue.\nSource: https://www.cornwall.gov.uk/libraries-mu
- seums-and-archives/libraries/your-local-library/newquay-library-and-visito
- r-information-service/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Family & Youth\nCost: F
+ ree\nHow to join: Just turn up\nThe source doesn't say whether this runs i
+ n school holidays. Check with the venue.\nSource: https://www.cornwall.gov
+ .uk/libraries-museums-and-archives/libraries/your-local-library/newquay-li
+ brary-and-visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-rhyme-time-songs-and-rhymes-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Rhyme Time (songs and rhymes)
 DTSTART;TZID=Europe/London:20261218T103000
 DTEND;TZID=Europe/London:20261218T110000
@@ -66,125 +66,125 @@ RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T103000
 EXDATE;TZID=Europe/London:20270101T103000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Families and under 5s\nCost: Not stated\nHow to j
- oin: Just turn up\nThe source doesn't say whether this runs in school holi
- days. Check with the venue.\nSource: https://www.cornwall.gov.uk/libraries
- -museums-and-archives/libraries/your-local-library/newquay-library-and-vis
- itor-information-service/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Families and under 5s\nType: Family & Youth\nCost
+ : Free\nHow to join: Just turn up\nThe source doesn't say whether this run
+ s in school holidays. Check with the venue.\nSource: https://www.cornwall.
+ gov.uk/libraries-museums-and-archives/libraries/your-local-library/newquay
+ -library-and-visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-chess-club-free-tuition-sa@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Chess Club (free tuition)
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T120000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261226T100000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Everyone\nCost: Free\nHow to join: Just turn up\n
- Source: https://www.cornwall.gov.uk/libraries-museums-and-archives/librari
- es/your-local-library/newquay-library-and-visitor-information-service/\nLa
- st checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Everyone\nType: Education\nCost: Free\nHow to joi
+ n: Just turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and
+ -archives/libraries/your-local-library/newquay-library-and-visitor-informa
+ tion-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-board-games-sa@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Board games
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261226T100000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Everyone\nCost: Free\nHow to join: Just turn up\n
- Source: https://www.cornwall.gov.uk/libraries-museums-and-archives/librari
- es/your-local-library/newquay-library-and-visitor-information-service/\nLa
- st checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Everyone\nType: Community\nCost: Free\nHow to joi
+ n: Just turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and
+ -archives/libraries/your-local-library/newquay-library-and-visitor-informa
+ tion-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-crochet-club-12-years-plus-sa@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Crochet Club (12 years plus)
 DTSTART;TZID=Europe/London:20261219T150000
 DTEND;TZID=Europe/London:20261219T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261226T150000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Teens and adults\nCost: Free\nHow to join: Just t
- urn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archives
- /libraries/your-local-library/newquay-library-and-visitor-information-serv
- ice/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Teens and adults\nType: Arts & Culture\nCost: Fre
+ e\nHow to join: Just turn up\nSource: https://www.cornwall.gov.uk/librarie
+ s-museums-and-archives/libraries/your-local-library/newquay-library-and-vi
+ sitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t3@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270109T140000
 DTEND;TZID=Europe/London:20270109T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
-  turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-visitor-information-se
- rvice/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Family & Youth\nCost: F
+ ree\nHow to join: Just turn up\nSource: https://www.cornwall.gov.uk/librar
+ ies-museums-and-archives/libraries/your-local-library/newquay-library-and-
+ visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t4@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270227T140000
 DTEND;TZID=Europe/London:20270227T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
-  turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-visitor-information-se
- rvice/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Family & Youth\nCost: F
+ ree\nHow to join: Just turn up\nSource: https://www.cornwall.gov.uk/librar
+ ies-museums-and-archives/libraries/your-local-library/newquay-library-and-
+ visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t5@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270417T140000
 DTEND;TZID=Europe/London:20270417T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270528T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
-  turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-visitor-information-se
- rvice/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Family & Youth\nCost: F
+ ree\nHow to join: Just turn up\nSource: https://www.cornwall.gov.uk/librar
+ ies-museums-and-archives/libraries/your-local-library/newquay-library-and-
+ visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t6@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270612T140000
 DTEND;TZID=Europe/London:20270612T150000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
-  turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-visitor-information-se
- rvice/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Family & Youth\nCost: F
+ ree\nHow to join: Just turn up\nSource: https://www.cornwall.gov.uk/librar
+ ies-museums-and-archives/libraries/your-local-library/newquay-library-and-
+ visitor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
  ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-book-club-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Book Club
 DTSTART;TZID=Europe/London:20261225T143000
 DTEND;TZID=Europe/London:20261225T153000
@@ -192,29 +192,29 @@ RRULE:FREQ=MONTHLY;BYDAY=-1FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T143000
 EXDATE;TZID=Europe/London:20270101T143000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Education\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-lanherne-u3a-bridge-wednesday-we@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Bridge (Wednesday)
 DTSTART;TZID=Europe/London:20261216T140000
 DTEND;TZID=Europe/London:20261216T160000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270723T235959Z
 LOCATION:The Lanherne\, 32 Ulalia Road\, Newquay\, TR7 2PZ
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:sandy-lodge-hotel-u3a-bridge-friday-evening-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Bridge (Friday evening)
 DTSTART;TZID=Europe/London:20261218T183000
 DTEND;TZID=Europe/London:20261218T203000
@@ -222,30 +222,30 @@ RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T183000
 EXDATE;TZID=Europe/London:20270101T183000
 LOCATION:Sandy Lodge Hotel\, 6-8 Hilgrove Road\, Newquay\, TR7 2QY
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-1st-friday-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Chess (1st Friday)
 DTSTART;TZID=Europe/London:20270101T123000
 DTEND;TZID=Europe/London:20270101T143000
 RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20270101T123000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-3rd-friday-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Chess (3rd Friday)
 DTSTART;TZID=Europe/London:20261218T123000
 DTEND;TZID=Europe/London:20261218T143000
@@ -253,116 +253,116 @@ RRULE:FREQ=MONTHLY;BYDAY=3FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T123000
 EXDATE;TZID=Europe/London:20270101T123000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-fort-inn-u3a-sunday-lunch-su@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Sunday Lunch
 DTSTART;TZID=Europe/London:20261220T120000
 DTEND;TZID=Europe/London:20261220T140000
 RRULE:FREQ=MONTHLY;BYDAY=3SU;UNTIL=20270723T235959Z
 LOCATION:The Fort Inn\, 63 Fore Street\, Newquay\, TR7 1HA
-DESCRIPTION:Who it's for: Older people\nCost: Pay for own meal\nHow to join
- : Book ahead\nThe source doesn't say whether this runs in school holidays.
-  Check with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-s
- chedule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: Pay for own 
+ meal\nHow to join: Book ahead\nThe source doesn't say whether this runs in
+  school holidays. Check with the venue.\nSource: https://newquay.u3asite.u
+ k/groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-beginners-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Yoga Beginners
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T110000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:Heron Centre\, Heron Tennis Centre\, Trenance Leisure Park\, Edgcu
  mbe Avenue\, Newquay\, TR7 2LZ
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Sports & Fitness\nCost: u3a m
+ embership\nHow to join: Book ahead\nThe source doesn't say whether this ru
+ ns in school holidays. Check with the venue.\nSource: https://newquay.u3as
+ ite.uk/groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-improvers-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Yoga Improvers
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T120000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:Heron Centre\, Heron Tennis Centre\, Trenance Leisure Park\, Edgcu
  mbe Avenue\, Newquay\, TR7 2LZ
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Sports & Fitness\nCost: u3a m
+ embership\nHow to join: Book ahead\nThe source doesn't say whether this ru
+ ns in school holidays. Check with the venue.\nSource: https://newquay.u3as
+ ite.uk/groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-technology-and-tea-tu@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Technology and Tea
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T110000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270723T235959Z
 LOCATION:Govenek Community Hub (Age UK Cornwall)\, Crantock Street\, Newqua
  y\, TR7 1JR
-DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
- nThe source doesn't say whether this runs in school holidays. Check with t
- he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
- l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
- -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Education\nCost: £5\nHow to 
+ join: Not stated\nThe source doesn't say whether this runs in school holid
+ ays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-assets/glo
+ balassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-ne
+ ws/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activit
+ ies-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-knit-and-natter-tu@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Knit and Natter
 DTSTART;TZID=Europe/London:20261215T130000
 DTEND;TZID=Europe/London:20261215T143000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270723T235959Z
 LOCATION:Govenek Community Hub (Age UK Cornwall)\, Crantock Street\, Newqua
  y\, TR7 1JR
-DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
- nThe source doesn't say whether this runs in school holidays. Check with t
- he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
- l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
- -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Arts & Culture\nCost: £5\nHo
+ w to join: Not stated\nThe source doesn't say whether this runs in school 
+ holidays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-asset
+ s/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/late
+ st-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-ac
+ tivities-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-memory-hub-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Memory Hub
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T113000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:Govenek Community Hub (Age UK Cornwall)\, Crantock Street\, Newqua
  y\, TR7 1JR
-DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
- nThe source doesn't say whether this runs in school holidays. Check with t
- he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
- l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
- -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Health & Wellbeing\nCost: £5
+ \nHow to join: Not stated\nThe source doesn't say whether this runs in sch
+ ool holidays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-a
+ ssets/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/
+ latest-news/2025---govenek-launches-new-sessions-and-activities/govenek-hu
+ b-activities-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-friday-club-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Friday Club
 DTSTART;TZID=Europe/London:20261218T100000
 DTEND;TZID=Europe/London:20261218T140000
@@ -371,19 +371,20 @@ EXDATE;TZID=Europe/London:20261225T100000
 EXDATE;TZID=Europe/London:20270101T100000
 LOCATION:Govenek Community Hub (Age UK Cornwall)\, Crantock Street\, Newqua
  y\, TR7 1JR
-DESCRIPTION:Who it's for: Older people\nCost: £11 plus refreshments\nHow t
- o join: Not stated\nThe source doesn't say whether this runs in school hol
- idays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-assets/g
- lobalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-
- news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activ
- ities-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Social Services\nCost: £11 p
+ lus refreshments\nHow to join: Not stated\nThe source doesn't say whether 
+ this runs in school holidays. Check with the venue.\nSource: https://www.a
+ geuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-scilly/original-
+ blocks/about-us/latest-news/2025---govenek-launches-new-sessions-and-activ
+ ities/govenek-hub-activities-timetable-v04-22.07.26.pdf\nLast checked: 15 
+ Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-happy-voices-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Happy Voices
 DTSTART;TZID=Europe/London:20261218T130000
 DTEND;TZID=Europe/London:20261218T140000
@@ -392,12 +393,12 @@ EXDATE;TZID=Europe/London:20261225T130000
 EXDATE;TZID=Europe/London:20270101T130000
 LOCATION:Govenek Community Hub (Age UK Cornwall)\, Crantock Street\, Newqua
  y\, TR7 1JR
-DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
- nThe source doesn't say whether this runs in school holidays. Check with t
- he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
- l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
- -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Arts & Culture\nCost: £5\nHo
+ w to join: Not stated\nThe source doesn't say whether this runs in school 
+ holidays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-asset
+ s/globalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/late
+ st-news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-ac
+ tivities-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
@@ -405,7 +406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr@near-h
  ere
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Newquay Foodbank (St Michael's)
 DTSTART;TZID=Europe/London:20261218T113000
 DTEND;TZID=Europe/London:20261218T140000
@@ -414,15 +415,15 @@ EXDATE;TZID=Europe/London:20261225T113000
 EXDATE;TZID=Europe/London:20270101T113000
 LOCATION:St Michael the Archangel Church\, St Michael's Road\, Newquay\, TR
  7 1RA
-DESCRIPTION:Who it's for: Everyone\nCost: Free (voucher needed)\nHow to joi
- n: Referral needed\nThe source doesn't say whether this runs in school hol
- idays. Check with the venue.\nSource: https://newquay.foodbank.org.uk/loca
- tions/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Everyone\nType: Food & Hospitality\nCost: Free (v
+ oucher needed)\nHow to join: Referral needed\nThe source doesn't say wheth
+ er this runs in school holidays. Check with the venue.\nSource: https://ne
+ wquay.foodbank.org.uk/locations/\nLast checked: 15 Dec 2026
 URL:https://newquay.foodbank.org.uk/locations/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-elevate-youth-theatre-mo@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Elevate Youth Theatre
 DTSTART;TZID=Europe/London:20261221T161500
 DTEND;TZID=Europe/London:20261221T181500
@@ -431,86 +432,104 @@ EXDATE;TZID=Europe/London:20261221T161500
 EXDATE;TZID=Europe/London:20261228T161500
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Children and teens\nCost: Not stated\nHow to join
- : Not stated\nThe source doesn't say whether this runs in school holidays.
-  Check with the venue.\nSource: https://newquaymethodist.org/\nLast checke
- d: 15 Dec 2026
+DESCRIPTION:Who it's for: Children and teens\nType: Arts & Culture\nCost: N
+ ot stated\nHow to join: Not stated\nThe source doesn't say whether this ru
+ ns in school holidays. Check with the venue.\nSource: https://newquaymetho
+ dist.org/\nLast checked: 15 Dec 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-georgia-s-voice-mental-health-suppor
  t-group-mo@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Georgia's Voice (mental health support group)
 DTSTART;TZID=Europe/London:20261221T183000
 DTEND;TZID=Europe/London:20261221T200000
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Adults\nCost: Not stated\nHow to join: Not stated
- \nThe source doesn't say whether this runs in school holidays. Check with 
- the venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 Nov 20
- 26
+DESCRIPTION:Who it's for: Adults\nType: Health & Wellbeing\nCost: Not state
+ d\nHow to join: Not stated\nThe source doesn't say whether this runs in sc
+ hool holidays. Check with the venue.\nSource: https://newquaymethodist.org
+ /\nLast checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-tuesday-tu@near-he
  re
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Community Showers (Tuesday)
 DTSTART;TZID=Europe/London:20261215T140000
 DTEND;TZID=Europe/London:20261215T150000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Everyone\nCost: Free\nHow to join: Just turn up\n
- The source doesn't say whether this runs in school holidays. Check with th
- e venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 Nov 2026
+DESCRIPTION:Who it's for: Everyone\nType: Social Services\nCost: Free\nHow 
+ to join: Just turn up\nThe source doesn't say whether this runs in school 
+ holidays. Check with the venue.\nSource: https://newquaymethodist.org/\nLa
+ st checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-thursday-th@near-h
  ere
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Community Showers (Thursday)
 DTSTART;TZID=Europe/London:20261217T113000
 DTEND;TZID=Europe/London:20261217T123000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Everyone\nCost: Free\nHow to join: Just turn up\n
- The source doesn't say whether this runs in school holidays. Check with th
- e venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 Nov 2026
+DESCRIPTION:Who it's for: Everyone\nType: Social Services\nCost: Free\nHow 
+ to join: Just turn up\nThe source doesn't say whether this runs in school 
+ holidays. Check with the venue.\nSource: https://newquaymethodist.org/\nLa
+ st checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-memory-cafe-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Memory Cafe
 DTSTART;TZID=Europe/London:20261217T140000
 DTEND;TZID=Europe/London:20261217T160000
 RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Older people\nCost: Not stated\nHow to join: Not 
- stated\nThe source doesn't say whether this runs in school holidays. Check
-  with the venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 
- Nov 2026
+DESCRIPTION:Who it's for: Older people\nType: Health & Wellbeing\nCost: Not
+  stated\nHow to join: Not stated\nThe source doesn't say whether this runs
+  in school holidays. Check with the venue.\nSource: https://newquaymethodi
+ st.org/\nLast checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-fellowship-friday-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Fellowship Friday
 DTSTART;TZID=Europe/London:20270108T190000
 DTEND;TZID=Europe/London:20270108T210000
 RRULE:FREQ=MONTHLY;BYDAY=2FR;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Everyone\nCost: Not stated\nHow to join: Not stat
- ed\nThe source doesn't say whether this runs in school holidays. Check wit
- h the venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 Nov 
- 2026
+DESCRIPTION:Who it's for: Everyone\nType: Place of Worship\nCost: Not state
+ d\nHow to join: Not stated\nThe source doesn't say whether this runs in sc
+ hool holidays. Check with the venue.\nSource: https://newquaymethodist.org
+ /\nLast checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-oasis-newquay-methodist-church-newquay-afternoon-singers-th@near-he
+ re
+DTSTAMP:20261215T204051Z
+SUMMARY:Newquay Afternoon Singers
+DTSTART;TZID=Europe/London:20261217T110000
+DTEND;TZID=Europe/London:20261217T130000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
+LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
+ , TR7 1RW
+DESCRIPTION:Who it's for: Everyone\nType: Arts & Culture\nCost: Not stated\
+ nHow to join: Not stated\nThe source doesn't say whether this runs in scho
+ ol holidays. Check with the venue.\nSource: https://newquaymethodist.org/e
+ vents/\nLast checked: 15 Dec 2026
+URL:https://newquaymethodist.org/events/
 END:VEVENT
 END:VCALENDAR

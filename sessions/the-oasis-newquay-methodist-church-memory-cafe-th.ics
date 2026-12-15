@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.7//EN
+PRODID:-//Near Here//Builder v0.8//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Memory Cafe
@@ -26,17 +26,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-memory-cafe-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:Memory Cafe
 DTSTART;TZID=Europe/London:20261217T140000
 DTEND;TZID=Europe/London:20261217T160000
 RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
-DESCRIPTION:Who it's for: Older people\nCost: Not stated\nHow to join: Not 
- stated\nThe source doesn't say whether this runs in school holidays. Check
-  with the venue.\nSource: https://newquaymethodist.org/\nLast checked: 16 
- Nov 2026
+DESCRIPTION:Who it's for: Older people\nType: Health & Wellbeing\nCost: Not
+  stated\nHow to join: Not stated\nThe source doesn't say whether this runs
+  in school holidays. Check with the venue.\nSource: https://newquaymethodi
+ st.org/\nLast checked: 16 Nov 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 END:VCALENDAR

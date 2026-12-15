@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.7//EN
+PRODID:-//Near Here//Builder v0.8//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:u3a Yoga Beginners
@@ -26,17 +26,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-beginners-th@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Yoga Beginners
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T110000
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270723T235959Z
 LOCATION:Heron Centre\, Heron Tennis Centre\, Trenance Leisure Park\, Edgcu
  mbe Avenue\, Newquay\, TR7 2LZ
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Sports & Fitness\nCost: u3a m
+ embership\nHow to join: Book ahead\nThe source doesn't say whether this ru
+ ns in school holidays. Check with the venue.\nSource: https://newquay.u3as
+ ite.uk/groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 END:VCALENDAR

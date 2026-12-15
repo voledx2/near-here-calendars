@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Near Here//Builder v0.7//EN
+PRODID:-//Near Here//Builder v0.8//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:u3a Bridge (Friday evening)
@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sandy-lodge-hotel-u3a-bridge-friday-evening-fr@near-here
-DTSTAMP:20261215T172511Z
+DTSTAMP:20261215T204051Z
 SUMMARY:u3a Bridge (Friday evening)
 DTSTART;TZID=Europe/London:20261218T183000
 DTEND;TZID=Europe/London:20261218T203000
@@ -34,10 +34,10 @@ RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261225T183000
 EXDATE;TZID=Europe/London:20270101T183000
 LOCATION:Sandy Lodge Hotel\, 6-8 Hilgrove Road\, Newquay\, TR7 2QY
-DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
- Book ahead\nThe source doesn't say whether this runs in school holidays. C
- heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 15 Dec 2026
+DESCRIPTION:Who it's for: Older people\nType: Community\nCost: u3a membersh
+ ip\nHow to join: Book ahead\nThe source doesn't say whether this runs in s
+ chool holidays. Check with the venue.\nSource: https://newquay.u3asite.uk/
+ groups-weekly-schedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 END:VCALENDAR
