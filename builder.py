@@ -1,5 +1,5 @@
 """
-Near Here calendars - builder script v0.7 (Week 10)
+Near Here calendars - builder script v0.8 (final improvements, December 2026)
 
 Reads the Timetable Sheet (a local .xlsx file, or the Google Sheet's
 "Publish to web" .xlsx link), checks every row, sets problem rows aside,
@@ -59,8 +59,24 @@ New in v0.7 (Week 10):
     link. The area pages keep the same buttons for everyone, and on Android a
     short note under them explains the 'Sync' setting and offers a link that
     adds every session as a calendar file (a copy that does not update itself)
+
+New in v0.8 (final improvements, December 2026):
+  - 'Category' column: each session has one of FABRIC's 14 categories, shown on
+    the area pages and in calendar entries; unknown or missing categories are
+    listed as warnings (they don't stop a session being published)
+  - 'Date added' column: sessions added in the last four weeks are marked 'New'
+    on the area pages, with a short list at the top
+  - gaps.html, a 'coverage and gaps' page for the team: live sessions counted by
+    area and audience, by area and category, and by area and day, with empty cells
+    highlighted, plus the new sessions and the sessions waiting for details
+  - source watch: each night the builder re-reads every source page and keeps a
+    fingerprint of its main text in source_watch.json. When a page changes after a
+    row's 'Last verified' date (and the row was checked at least a week ago), the
+    Problems list asks the team to re-check that row. A person still decides what
+    changes; nothing is copied from the page automatically
 """
 import csv
+import hashlib
 import html
 import json
 import re
@@ -71,6 +87,7 @@ import math
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
+from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -98,6 +115,13 @@ SITE = "https://voledx2.github.io/near-here-calendars/"
 CLOSURES = {}  # date -> reason, from the optional Closures tab; filled in by main()
 BUILD_DATE = [None]  # set by main(), so the pages only list closures still to come
 ROAD_COL = "If no sessions, send people to"
+CATEGORIES = ["Community", "Family & Youth", "Sports & Fitness", "Arts & Culture", "Place of Worship",
+              "Park & Green Space", "Education", "Health & Wellbeing", "Social Services",
+              "Charity & Social Enterprise", "Food & Hospitality", "Environment", "Business", "Other"]  # FABRIC's 14
+AUDIENCES = ["Everyone", "Families and under 5s", "Children and teens", "Teens and adults", "Adults", "Older people"]
+NEW_DAYS = 28  # sessions added this recently are marked 'New'
+RECHECK_GAP_DAYS = 7  # a changed source page asks for a re-check at most once a week per row
+WATCH_FILE = "source_watch.json"
 
 
 def slug(text):
@@ -181,6 +205,64 @@ def lookup_postcodes(postcodes):
         return found
     except Exception:
         return None
+
+
+# Lines that change by themselves on many pages (calendar grids, 'today', dates)
+NOISE_RE = re.compile(r"^(?:\d{1,2}|[MTWFS]|today|\W*)$", re.I)
+DATE_RE = re.compile(r"\b\d{1,2}(?:st|nd|rd|th)?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s+\d{2,4})?\b"
+                     r"|\b(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*day\s+(?=\d)|\b\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}\b", re.I)
+
+
+def page_fingerprint(data, content_type=""):
+    """A short fingerprint of a source page's main text. Markup, scripts and dates that
+    change by themselves are ignored, so the same wording gives the same fingerprint."""
+    if data[:4] == b"%PDF" or "pdf" in content_type:
+        return hashlib.sha256(data).hexdigest()[:16]
+    text = data.decode("utf-8", "replace")
+    text = re.sub(r"(?is)<(script|style|noscript|svg|head|template)\b.*?</\1\s*>", " ", text)
+    text = re.sub(r"(?s)<!--.*?-->", " ", text)
+    text = re.sub(r"(?i)<br\s*/?>|</(?:p|div|li|tr|td|th|h\d|section|article|header|footer|ul|ol)\s*>", "\n", text)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    lines = []
+    for line in text.splitlines():
+        line = " ".join(DATE_RE.sub(" ", line).split())
+        if line and not NOISE_RE.match(line):
+            lines.append(line.lower())
+    return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()[:16]
+
+
+def fetch_fingerprint(url):
+    """Fingerprint of the page at url, or None if it can't be read tonight."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": f"Mozilla/5.0 (compatible; near-here-builder; {SITE})"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return page_fingerprint(resp.read(), resp.headers.get("Content-Type", "").lower())
+    except Exception:
+        return None
+
+
+def watch_sources(urls, state, build_date, fetch=fetch_fingerprint):
+    """Re-read each source page and record the date its text last changed.
+    state maps url -> {fingerprint, changed, first_read, last_read}; it is updated in place.
+    Returns url -> 'first read' / 'unchanged' / 'changed tonight' / 'could not be read'."""
+    today, status = build_date.isoformat(), {}
+    for url in sorted(urls):
+        fp, old = fetch(url), state.get(url)
+        if fp is None:
+            status[url] = "could not be read"
+        elif old is None:
+            state[url] = {"fingerprint": fp, "changed": None, "first_read": today, "last_read": today}
+            status[url] = "first read"
+        elif old["fingerprint"] != fp:
+            old.update(fingerprint=fp, changed=today, last_read=today)
+            status[url] = "changed tonight"
+        else:
+            old["last_read"] = today
+            status[url] = "unchanged"
+    for url in list(state):
+        if url not in urls:
+            del state[url]  # no longer used by any session
+    return status
 
 
 def pretty_time(hhmm):
@@ -299,7 +381,10 @@ def vevents(r, venue, term_parts, build_date, stamp, horizon):
     if r["Term-time only"] == "Yes":
         windows = [(i, max(a, build_date), b) for i, (a, b) in enumerate(term_parts) if b >= build_date]
     location = ", ".join(x for x in (venue["name"], venue.get("address"), venue.get("postcode")) if x)
-    notes = [f"Who it's for: {r['Audience']}", f"Cost: {r.get('Cost') or 'Not stated'}",
+    notes = [f"Who it's for: {r['Audience']}"]
+    if r.get("Category") in CATEGORIES:
+        notes.append(f"Type: {r['Category']}")
+    notes += [f"Cost: {r.get('Cost') or 'Not stated'}",
              f"How to join: {r.get('How to join') or 'Not stated'}"]
     if r["Term-time only"] == "Not stated":
         notes.append("The source doesn't say whether this runs in school holidays. Check with the venue.")
@@ -348,7 +433,7 @@ END:VTIMEZONE""".split("\n")
 
 
 def write_feed(path, title, events):
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Near Here//Builder v0.7//EN", "CALSCALE:GREGORIAN",
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Near Here//Builder v0.8//EN", "CALSCALE:GREGORIAN",
              "METHOD:PUBLISH", f"X-WR-CALNAME:{ics_escape(title)}", f"X-WR-TIMEZONE:{TZ}",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"] + VTIMEZONE
     for ev in events:
@@ -378,6 +463,11 @@ a{color:var(--accent)}
 .meta{color:var(--muted);font-size:.92rem;margin:.1rem 0}
 .tag{display:inline-block;background:var(--soft);border-radius:999px;padding:1px 10px;font-size:.82rem;margin-right:4px}
 .note{color:var(--warn);font-size:.9rem}
+.tag.new{background:#fff0c2;color:#6b4a00;font-weight:600}
+.tag.cat{background:#eef1f8}
+td.n{text-align:center;font-variant-numeric:tabular-nums}
+td.gap{text-align:center;background:#fbe9e7;color:#8a2a1a}
+th.side{background:var(--card);font-weight:600}
 .boxtitle{margin:0 0 .3rem;font-size:1.1rem}
 .daynav a{display:inline-block;padding:4px 2px}
 label{font-weight:600;display:block;margin-bottom:6px}
@@ -472,11 +562,13 @@ def area_page(zone, zone_feeds, sessions, built):
             if s["postcode"]:
                 place += (f', <a href="https://www.openstreetmap.org/search?query={urllib.parse.quote(s["postcode"])}">'
                           f'{html.escape(s["postcode"])}</a>')
-            cards.append(f'''<div class="card" data-aud="{html.escape(s["audience"])}">
+            new = '<span class="tag new">New</span>' if s["new"] else ""
+            cat = f'<span class="tag cat">{html.escape(s["category"])}</span>' if s["category"] else ""
+            cards.append(f'''<div class="card" id="{s["file"][:-4]}" data-aud="{html.escape(s["audience"])}">
 <h3>{html.escape(s["name"])}</h3>
 <p class="meta">{when}{nxt}</p>
 <p class="meta">{place}</p>
-<p><span class="tag">{html.escape(s["audience"])}</span><span class="tag">{html.escape(s["cost"])}</span></p>
+<p>{new}<span class="tag">{html.escape(s["audience"])}</span>{cat}<span class="tag">{html.escape(s["cost"])}</span></p>
 <p class="meta">How to join: {html.escape(s["join"] if s["join"] != "Not stated" else "not stated, see where this came from")}</p>{term}
 <div class="btns"><a class="btn small alt" href="../sessions/{s["file"]}">Add only this session</a>
 <a class="btn small alt" href="{html.escape(s["source"])}" rel="noopener">Where this came from (checked {s["checked"]})</a></div>
@@ -486,9 +578,14 @@ def area_page(zone, zone_feeds, sessions, built):
     upcoming = sorted(d for d in CLOSURES if d >= (BUILD_DATE[0] or date.today()))
     closed = (" No sessions on " + ", ".join(f'{d.strftime("%a %d %b %Y").replace(" 0", " ")} ({html.escape(CLOSURES[d])})'
                                              for d in upcoming) + ".") if upcoming else ""
+    fresh = [s for s in sorted(sessions, key=lambda x: (DAYS.index(x["day"]), x["start"])) if s["new"]]
+    new_line = ('<p class="small"><strong>New in the last four weeks:</strong> '
+                + ", ".join(f'<a href="#{s["file"][:-4]}">{html.escape(s["name"])}</a> ({s["day"]}s)' for s in fresh)
+                + ".</p>") if fresh else ""
     inner = f'''<p class="small"><a href="../index.html">← Find another area</a></p>
 <h1>{html.escape(zone)}: regular sessions</h1>
 <p class="lede">{len(sessions)} regular sessions in the {html.escape(zone)} area of Newquay.</p>
+{new_line}
 <div class="card">
 <h2 class="boxtitle">Add all of them to your calendar</h2>
 <p class="small">One tap adds every session below, and new or changed sessions then appear by themselves. To add just one session, use 'Add only this session' under it instead.</p>
@@ -536,7 +633,7 @@ def finder_page(zones_json, live, ready_n, blocked_n, built, has_test):
 <h2>Or pick an area</h2>
 <ul class="areas">{items or '<li>No areas are live yet.</li>'}</ul>
 <footer class="small">{ready_n} sessions are live. {blocked_n} more are waiting for missing details. Rebuilt every night from the team's Timetable Sheet; last built {built}.
-<br>For the team: <a href="problems.html">problems list</a> · <a href="build_report.txt">build report</a> · <a href="posters/index.html">printable posters</a>{test}</footer>'''
+<br>For the team: <a href="problems.html">problems list</a> · <a href="gaps.html">coverage and gaps</a> · <a href="build_report.txt">build report</a> · <a href="posters/index.html">printable posters</a>{test}</footer>'''
     script = f'''const Z={json.dumps(zones_json)};
 const out=document.getElementById('out');
 function km(a,b,c,d){{const r=x=>x*Math.PI/180,R=6371,dl=r(c-a),dn=r(d-b);const h=Math.sin(dl/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}}
@@ -562,6 +659,57 @@ const shown=near.live?near.slug:(live[0]?live[0].slug:'');const more=live.filter
 if(near.live&&more.length)h+='<p class="small">Also close by: '+more.map(z=>'<a href="areas/'+z.slug+'.html">'+esc(z.name)+'</a> ('+z.d.toFixed(1)+' km)').join(', ')+'. Distances are in a straight line.</p>';
 say(h)}});'''
     return page("Near Here: regular sessions near you", inner, script)
+
+
+def count_table(title, intro, rows_by, zones, items, key):
+    """A table of live session counts: one row per value of `key`, one column per area."""
+    head = "".join(f"<th>{html.escape(z)}</th>" for z in zones) + "<th>All areas</th>"
+    body = []
+    for value in rows_by:
+        cells, total = [], 0
+        for z in zones:
+            n = sum(1 for s in items.get(z, []) if s[key] == value)
+            total += n
+            cells.append(f'<td class="{"n" if n else "gap"}">{n}</td>')
+        body.append(f'<tr><th class="side">{html.escape(value)}</th>{"".join(cells)}<td class="{"n" if total else "gap"}">{total}</td></tr>')
+    return (f"<h2>{html.escape(title)}</h2><p class=\"small\">{intro}</p>"
+            f'<div class="wrap"><table><tr><th></th>{head}</tr>{"".join(body)}</table></div>')
+
+
+def gaps_page(zone_names, session_info, waiting, built):
+    """Coverage and gaps for the team: where and for whom sessions are listed, and where none are."""
+    live = [s for z in zone_names for s in session_info.get(z, [])]
+    empty_areas = [z for z in zone_names if not session_info.get(z)]
+    used_cats = {s["category"] for s in live}
+    missing_cats = [c for c in CATEGORIES if c not in used_cats and c != "Other"]
+    audiences = AUDIENCES + sorted({s["audience"] for s in live} - set(AUDIENCES))
+    no_cat = [s for s in live if not s["category"]]
+    cats = CATEGORIES + (["Not set"] if no_cat else [])
+    for s in no_cat:
+        s["category_row"] = "Not set"
+    for s in live:
+        s.setdefault("category_row", s["category"])
+    fresh = sorted((s for s in live if s["new"]), key=lambda s: s["added"], reverse=True)
+    new_list = "".join(f'<li>{html.escape(s["name"])}: {html.escape(s["zone"])}, {s["day"]}s, added {s["added"]:%d %b %Y}</li>'
+                       for s in fresh) or "<li>None in the last four weeks.</li>"
+    wait_rows = "".join(f"<tr><td>{html.escape(w['name'])}</td><td>{html.escape(w['zone'])}</td>"
+                        f"<td>{html.escape(w['category'] or 'Not set')}</td><td>{html.escape(w['problem'])}</td></tr>" for w in waiting)
+    inner = f'''<p class="small"><a href="index.html">← Back to the postcode finder</a></p>
+<h1>Coverage and gaps</h1>
+<p class="lede">What the {len(live)} live sessions cover, and where nothing is listed yet. Rebuilt every night from the Timetable Sheet; last built {built}.</p>
+<div class="card"><h2 class="boxtitle">At a glance</h2>
+<p>Areas with no sessions listed: <strong>{html.escape(", ".join(empty_areas) or "none")}</strong>.</p>
+<p>FABRIC categories with no sessions listed: <strong>{html.escape(", ".join(missing_cats) or "none")}</strong>.</p>
+<p class="small">A red 0 means no session is listed there yet. That can mean nothing happens, or that nobody has found and added it yet. Both are worth a look when deciding where to search next.</p></div>
+{count_table("By area and who it's for", "Each live session counted once, under its main audience.", audiences, zone_names, session_info, "audience")}
+{count_table("By area and type of activity", "Types are FABRIC's 14 categories.", cats, zone_names, session_info, "category_row")}
+{count_table("By area and day of the week", "When sessions run.", DAYS, zone_names, session_info, "day")}
+<h2>New in the last four weeks</h2><ul>{new_list}</ul>
+<h2>Waiting for details ({len(waiting)})</h2>
+<p class="small">These sessions are in the sheet but kept off the calendars until a detail is found. Fixing them would fill some of the gaps above.</p>
+<div class="wrap"><table><tr><th>Session</th><th>Area</th><th>Type</th><th>What's missing</th></tr>{wait_rows or '<tr><td colspan="4">None</td></tr>'}</table></div>
+<footer class="small">For the team: <a href="problems.html">problems list</a> · <a href="build_report.txt">build report</a></footer>'''
+    return page("Near Here: coverage and gaps", inner), empty_areas, missing_cats
 
 
 POSTER_STYLE = """
@@ -696,6 +844,38 @@ def main():
                 CLOSURES[d] = reason
             else:
                 warnings.append((f"Closures row {rown}", f"Date '{raw}' not understood", "Write it as DD/MM/YYYY, e.g. 25/12/2026"))
+    # Category and Date added (v0.8): problems here are warnings, they don't hold a session back.
+    for rown, r in rows:
+        if r.get("Status") == "Paused":
+            continue
+        name = r.get("Session name") or "(no name)"
+        cat = r.get("Category")
+        if not cat:
+            warnings.append((f"Row {rown}: {name}", "No category", "Pick one of FABRIC's 14 categories from the dropdown"))
+        elif cat not in CATEGORIES:
+            warnings.append((f"Row {rown}: {name}", f"Category '{cat}' is not one of FABRIC's 14", "Pick one from the dropdown"))
+        if r.get("Date added") not in (None, "") and not as_date(r.get("Date added")):
+            warnings.append((f"Row {rown}: {name}", f"Date added '{r.get('Date added')}' not understood", "Write it as DD/MM/YYYY"))
+
+    # Source watch (v0.8): re-read every source page and note when its text last changed.
+    active_rows = [(n, r) for n, r in rows if r.get("Status") != "Paused"]
+    urls = {r.get("Source link") for _, r in active_rows if str(r.get("Source link") or "").startswith("http")}
+    watch_path = outdir / WATCH_FILE
+    try:
+        watch = json.loads(watch_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        watch = {}
+    source_status = watch_sources(urls, watch, build_date)
+    watch_path.write_text(json.dumps(watch, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    recheck = []  # (row, session, problem, fix)
+    for rown, r in active_rows:
+        w = watch.get(r.get("Source link")) or {}
+        changed, verified = as_date(w.get("changed")), as_date(r.get("Last verified"))
+        if changed and verified and changed > verified and (build_date - verified).days >= RECHECK_GAP_DAYS:
+            recheck.append((rown, r.get("Session name") or "(no name)",
+                            f"The source page changed on {changed:%d %b %Y}, after this row was last checked ({verified:%d %b %Y})",
+                            "Open the source link, check the details, then update Last verified"))
+
     used = {r.get("Venue") for _, r in rows}
     to_check = {v["postcode"] for n, v in venues.items() if n in used and v["postcode"]} | {pc for _, pc in zones if pc}
     where = lookup_postcodes(to_check)
@@ -740,13 +920,16 @@ def main():
         write_feed(outdir / "sessions" / f"{sid}.ics", r["Session name"], evs)
         nd = next_dates(r, term_parts, build_date, horizon)
         verified = as_date(r.get("Last verified"))
+        added = as_date(r.get("Date added"))
         session_info.setdefault(v["zone"], []).append({
             "name": r["Session name"], "day": r["Day"], "start": as_time(r["Start"]), "end": as_time(r["End"]),
             "often": how_often_words(r), "next": nd[0].strftime("%a %d %b").replace(" 0", " ") if nd else "",
             "venue": v["name"], "postcode": v["postcode"], "audience": r["Audience"],
             "cost": r.get("Cost") if r.get("Cost") not in (None, "", "Not stated") else "Cost not stated", "join": r.get("How to join") or "Not stated",
             "term": r["Term-time only"], "source": r["Source link"], "file": f"{sid}.ics",
-            "checked": verified.strftime("%d %b %Y") if verified else "unknown"})
+            "checked": verified.strftime("%d %b %Y") if verified else "unknown",
+            "category": r.get("Category") if r.get("Category") in CATEGORIES else "", "zone": v["zone"],
+            "added": added, "new": bool(added and 0 <= (build_date - added).days < NEW_DAYS)})
 
     written = []
     for (zone, aud), evs in sorted(feeds.items(), key=lambda kv: (kv[0][0], kv[0][1] != "Everything", kv[0][1])):
@@ -768,6 +951,19 @@ def main():
 
     posters = write_posters(outdir, zones_live, session_info, built)
 
+    # Coverage and gaps page (v0.8)
+    by_row = dict(rows)
+    waiting = []
+    for rown in sorted({p[0] for p in problems}):
+        r = by_row[rown]
+        v = venues.get(r.get("Venue")) or {}
+        waiting.append({"name": r.get("Session name") or "(no name)", "zone": v.get("zone") or "Not placed",
+                        "category": r.get("Category") if r.get("Category") in CATEGORIES else "",
+                        "problem": next(p[2] for p in problems if p[0] == rown)})
+    zone_order = [z for z, _ in zones] + sorted({v["zone"] for v in venues.values() if v["zone"]} - {z for z, _ in zones})
+    gaps_html, empty_areas, missing_cats = gaps_page(zone_order, session_info, waiting, built)
+    (outdir / "gaps.html").write_text(gaps_html, encoding="utf-8")
+
     # Data quality summary
     active = [r for _, r in rows if r.get("Status") != "Paused"]
     blocked_rows = sorted({p[0] for p in problems})
@@ -784,7 +980,7 @@ def main():
                   for z in zone_names]
     placed = sum(1 for z in zones_json if z["lat"] is not None)
     summary = [
-        f"Near Here builder v0.7 - build date {build_date.isoformat()}",
+        f"Near Here builder v0.8 - build date {build_date.isoformat()}",
         f"Calendars run until: {horizon.strftime('%d %b %Y')}",
         f"Sessions in the sheet (not paused): {len(active)} from {sources} sources",
         f"Published to calendars: {len(ready)}",
@@ -798,6 +994,13 @@ def main():
         f"Areas placed on the map for the postcode finder: {placed} of {len(zones_json)}",
         f"Area pages written: {len(zones_live)}; single-session calendar files: {sum(len(v) for v in session_info.values())}",
         f"Printable QR posters: {posters}" + ("" if posters else " (segno not installed, posters skipped)"),
+        f"Sessions with a FABRIC category: {sum(1 for r in active if r.get('Category') in CATEGORIES)} of {len(active)}",
+        f"New sessions (added in the last {NEW_DAYS} days) on the calendars: {sum(1 for v in session_info.values() for x in v if x['new'])}",
+        f"Areas with no sessions listed: {', '.join(empty_areas) or 'none'}",
+        f"FABRIC categories with no sessions listed: {', '.join(missing_cats) or 'none'}",
+        f"Source pages watched: {len(source_status)} ("
+        + ", ".join(f"{n} {k}" for k, n in sorted(Counter(source_status.values()).items())) + ")" if source_status else "Source pages watched: 0",
+        f"Rows to re-check because their source page changed: {len(recheck)}",
         "Feeds written:",
     ] + [f"  {fn}  ({n} calendar series)" for _, _, fn, n in written]
     (outdir / "build_report.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
@@ -809,13 +1012,22 @@ def main():
 
     prow = "".join(f"<tr><td>{n}</td><td>{html.escape(s)}</td><td>{html.escape(p)}</td><td>{html.escape(f)}</td></tr>" for n, s, p, f in problems)
     wrow = "".join(f"<tr><td>{html.escape(n)}</td><td>{html.escape(p)}</td><td>{html.escape(f)}</td></tr>" for n, p, f in warnings)
+    rrow = "".join(f"<tr><td>{n}</td><td>{html.escape(s)}</td><td>{html.escape(p)}</td><td>{html.escape(f)}</td></tr>" for n, s, p, f in recheck)
+    srow = "".join(f'<tr><td><a href="{html.escape(u)}" rel="noopener">{html.escape(u.split("://", 1)[-1][:70])}</a></td>'
+                   f'<td>{sum(1 for _, r in active_rows if r.get("Source link") == u)}</td><td>{html.escape(st)}</td>'
+                   f'<td>{html.escape(as_date(watch[u]["changed"]).strftime("%d %b %Y") if u in watch and watch[u].get("changed") else "not since first read")}</td></tr>'
+                   for u, st in sorted(source_status.items()))
     (outdir / "problems.html").write_text(page("Near Here problems list", f"""
 <h1>Problems list</h1>
 <p>Built {built}. Sessions below are kept off the calendars until the row is fixed in the Timetable Sheet. Fixes go live the next morning.</p>
 <div class="wrap"><table><tr><th>Sheet row</th><th>Session</th><th>Problem</th><th>How to fix</th></tr>{prow or '<tr><td colspan="4">No problems</td></tr>'}</table></div>
 <h2>Venue and area warnings</h2><p>These don't stop sessions being published. Postcodes {postcode_note}.</p>
-<div class="wrap"><table><tr><th>Venue or area</th><th>Warning</th><th>How to fix</th></tr>{wrow or '<tr><td colspan="3">None</td></tr>'}</table></div>
-<p><a href="index.html">Back to the postcode finder</a></p>"""), encoding="utf-8")
+<div class="wrap"><table><tr><th>Row, venue or area</th><th>Warning</th><th>How to fix</th></tr>{wrow or '<tr><td colspan="3">None</td></tr>'}</table></div>
+<h2>Sessions to re-check</h2><p>The builder re-reads every source page each night. These rows' source pages have changed since the rows were last checked. Nothing is taken off the calendars: open the source, check the details, then update Last verified.</p>
+<div class="wrap"><table><tr><th>Sheet row</th><th>Session</th><th>Why</th><th>What to do</th></tr>{rrow or '<tr><td colspan="4">None</td></tr>'}</table></div>
+<h2>Source pages</h2><p class="small">Tonight's reading of each source page. Only the page's main text is compared; dates that change by themselves are ignored.</p>
+<div class="wrap"><table><tr><th>Source page</th><th>Sessions</th><th>Tonight</th><th>Last changed</th></tr>{srow or '<tr><td colspan="4">None</td></tr>'}</table></div>
+<p><a href="index.html">Back to the postcode finder</a> · <a href="gaps.html">coverage and gaps</a></p>"""), encoding="utf-8")
     print("\n".join(summary))
 
 
