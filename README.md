@@ -7,11 +7,13 @@ Regular local sessions in Newquay, ready to add to your phone's calendar.
 Near Here keeps every regular session (toddler groups, u3a clubs, foodbanks, youth theatre and more) in one Google Sheet, the *Timetable Sheet*, kept up to date by volunteers. Every night a GitHub Actions job runs `builder.py`, which checks every row and rebuilds this website:
 
 - **Calendar feeds** (`feeds/`): one per area and audience. Added once on iPhone, Google Calendar or Outlook, they update themselves.
-- **Area pages** (`areas/`) listing every session by day, with where the details came from and when they were last checked.
+- **Area pages** (`areas/`) listing every session by day, with its type of activity (one of FABRIC's 14 categories), where the details came from and when they were last checked. Sessions added in the last four weeks are marked 'New'.
 - **Postcode finder** (`index.html`): points residents to their nearest area with sessions, by road.
 - **Single-session files** (`sessions/`) for 'Add only this session'.
 - **QR posters** (`posters/`), one A4 poster per area plus a general one.
 - **Problems list** (`problems.html`, `problems.csv`) and **build report** (`build_report.txt`) for the team.
+- **Coverage and gaps** (`gaps.html`) for the team: live sessions by area and audience, area and category, and area and day, with empty cells highlighted.
+- **Source watch** (`source_watch.json`): each night the builder re-reads every source page; if a page has changed since a row was last checked, the row is listed on the Problems list under 'Sessions to re-check'.
 
 Rows with a problem (a missing time, an unknown week of the month, a row not re-checked for 60 days) are held back and listed on the Problems list instead of being published.
 
@@ -35,4 +37,4 @@ Volunteers follow the Near Here volunteer guide: about 10 minutes a week to fix 
 
 ## Version
 
-Builder v0.7 (December 2026). Part of the FABRIC / Community Fabric project, Teesside University London.
+Builder v0.8 (December 2026). Part of the FABRIC / Community Fabric project, Teesside University London.
