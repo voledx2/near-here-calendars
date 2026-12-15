@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:crantock-village-hall-u3a-antiques-and-collectables-mo@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Antiques and Collectables
 DTSTART;TZID=Europe/London:20261228T101500
 DTEND;TZID=Europe/London:20261228T121500
@@ -35,7 +35,7 @@ LOCATION:Crantock Village Hall\, Halwyn Road\, Crantock\, TR8 5RT
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 END:VCALENDAR

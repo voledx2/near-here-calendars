@@ -26,17 +26,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-board-games-sa@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Board games
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
+EXDATE;TZID=Europe/London:20261226T100000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Everyone\nCost: Free\nHow to join: Just turn up\n
  Source: https://www.cornwall.gov.uk/libraries-museums-and-archives/librari
- es/your-local-library/newquay-library-and-information-service/\nLast check
- ed: 04 Nov 2026
+ es/your-local-library/newquay-library-and-visitor-information-service/\nLa
+ st checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 END:VCALENDAR

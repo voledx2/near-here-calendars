@@ -26,17 +26,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-crochet-club-12-years-plus-sa@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Crochet Club (12 years plus)
 DTSTART;TZID=Europe/London:20261219T150000
 DTEND;TZID=Europe/London:20261219T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
+EXDATE;TZID=Europe/London:20261226T150000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Teens and adults\nCost: Free\nHow to join: Just t
  urn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archives
- /libraries/your-local-library/newquay-library-and-information-service/\nLa
- st checked: 04 Nov 2026
+ /libraries/your-local-library/newquay-library-and-visitor-information-serv
+ ice/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 END:VCALENDAR

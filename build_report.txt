@@ -6,7 +6,7 @@ Held back for fixing: 9 (10 problems)
 Venue and area warnings: 1 (postcodes checked with postcodes.io)
 Field completeness (10 key fields, 'Not stated' counts as missing): 96%
 Sessions where term-time is known (Yes/No): 4 of 41
-Sessions verified in the last 30 days: 30 of 41
+Sessions verified in the last 30 days: 41 of 41
 Zones with live calendars: Crantock, St Columb Minor, Town centre
 Closure dates applied to all sessions: 25 Dec 2026, 01 Jan 2027
 Areas placed on the map for the postcode finder: 6 of 6

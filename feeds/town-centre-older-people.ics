@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-u3a-book-club-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Book Club
 DTSTART;TZID=Europe/London:20261225T143000
 DTEND;TZID=Europe/London:20261225T153000
@@ -37,12 +37,12 @@ LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-lanherne-u3a-bridge-wednesday-we@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Bridge (Wednesday)
 DTSTART;TZID=Europe/London:20261216T140000
 DTEND;TZID=Europe/London:20261216T160000
@@ -51,12 +51,12 @@ LOCATION:The Lanherne\, 32 Ulalia Road\, Newquay\, TR7 2PZ
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:sandy-lodge-hotel-u3a-bridge-friday-evening-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Bridge (Friday evening)
 DTSTART;TZID=Europe/London:20261218T183000
 DTEND;TZID=Europe/London:20261218T203000
@@ -67,12 +67,12 @@ LOCATION:Sandy Lodge Hotel\, 6-8 Hilgrove Road\, Newquay\, TR7 2QY
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-1st-friday-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Chess (1st Friday)
 DTSTART;TZID=Europe/London:20270101T123000
 DTEND;TZID=Europe/London:20270101T143000
@@ -82,12 +82,12 @@ LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-3rd-friday-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Chess (3rd Friday)
 DTSTART;TZID=Europe/London:20261218T123000
 DTEND;TZID=Europe/London:20261218T143000
@@ -98,12 +98,12 @@ LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-fort-inn-u3a-sunday-lunch-su@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Sunday Lunch
 DTSTART;TZID=Europe/London:20261220T120000
 DTEND;TZID=Europe/London:20261220T140000
@@ -112,12 +112,12 @@ LOCATION:The Fort Inn\, 63 Fore Street\, Newquay\, TR7 1HA
 DESCRIPTION:Who it's for: Older people\nCost: Pay for own meal\nHow to join
  : Book ahead\nThe source doesn't say whether this runs in school holidays.
   Check with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-s
- chedule/\nLast checked: 16 Nov 2026
+ chedule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-beginners-th@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Yoga Beginners
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T110000
@@ -127,12 +127,12 @@ LOCATION:Heron Centre\, Heron Tennis Centre\, Trenance Leisure Park\, Edgcu
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-improvers-th@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Yoga Improvers
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T120000
@@ -142,12 +142,12 @@ LOCATION:Heron Centre\, Heron Tennis Centre\, Trenance Leisure Park\, Edgcu
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-technology-and-tea-tu@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Technology and Tea
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T110000
@@ -159,14 +159,14 @@ DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
  he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
  l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
  -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 16 Nov 2026
+ -22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-knit-and-natter-tu@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Knit and Natter
 DTSTART;TZID=Europe/London:20261215T130000
 DTEND;TZID=Europe/London:20261215T143000
@@ -178,14 +178,14 @@ DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
  he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
  l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
  -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 16 Nov 2026
+ -22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-memory-hub-th@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Memory Hub
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T113000
@@ -197,14 +197,14 @@ DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
  he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
  l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
  -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 16 Nov 2026
+ -22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-friday-club-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Friday Club
 DTSTART;TZID=Europe/London:20261218T100000
 DTEND;TZID=Europe/London:20261218T140000
@@ -218,14 +218,14 @@ DESCRIPTION:Who it's for: Older people\nCost: £11 plus refreshments\nHow t
  idays. Check with the venue.\nSource: https://www.ageuk.org.uk/bp-assets/g
  lobalassets/cornwall--the-isles-of-scilly/original-blocks/about-us/latest-
  news/2025---govenek-launches-new-sessions-and-activities/govenek-hub-activ
- ities-timetable-v04-22.07.26.pdf\nLast checked: 16 Nov 2026
+ ities-timetable-v04-22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-happy-voices-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Happy Voices
 DTSTART;TZID=Europe/London:20261218T130000
 DTEND;TZID=Europe/London:20261218T140000
@@ -239,14 +239,14 @@ DESCRIPTION:Who it's for: Older people\nCost: £5\nHow to join: Not stated\
  he venue.\nSource: https://www.ageuk.org.uk/bp-assets/globalassets/cornwal
  l--the-isles-of-scilly/original-blocks/about-us/latest-news/2025---govenek
  -launches-new-sessions-and-activities/govenek-hub-activities-timetable-v04
- -22.07.26.pdf\nLast checked: 16 Nov 2026
+ -22.07.26.pdf\nLast checked: 15 Dec 2026
 URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
  scilly/original-blocks/about-us/latest-news/2025---govenek-launches-new-se
  ssions-and-activities/govenek-hub-activities-timetable-v04-22.07.26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-memory-cafe-th@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Memory Cafe
 DTSTART;TZID=Europe/London:20261217T140000
 DTEND;TZID=Europe/London:20261217T160000

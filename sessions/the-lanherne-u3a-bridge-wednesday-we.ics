@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-lanherne-u3a-bridge-wednesday-we@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Bridge (Wednesday)
 DTSTART;TZID=Europe/London:20261216T140000
 DTEND;TZID=Europe/London:20261216T160000
@@ -35,7 +35,7 @@ LOCATION:The Lanherne\, 32 Ulalia Road\, Newquay\, TR7 2PZ
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 END:VCALENDAR

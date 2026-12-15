@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:st-columba-s-church-st-columb-minor-newquay-foodbank-st-columb-minor-tu
  @near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Newquay Foodbank (St Columb Minor)
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T120000
@@ -37,13 +37,13 @@ LOCATION:St Columba's Church\, St Columb Minor\, St Columb Minor\, Newquay\
 DESCRIPTION:Who it's for: Everyone\nCost: Free (voucher needed)\nHow to joi
  n: Referral needed\nThe source doesn't say whether this runs in school hol
  idays. Check with the venue.\nSource: https://newquay.foodbank.org.uk/loca
- tions/\nLast checked: 16 Nov 2026
+ tions/\nLast checked: 15 Dec 2026
 URL:https://newquay.foodbank.org.uk/locations/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-columb-church-st-columb-major-newquay-foodbank-st-columb-major-sa@ne
  ar-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Newquay Foodbank (St Columb Major)
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T120000
@@ -52,7 +52,7 @@ LOCATION:St Columb Church\, St Columb Major\, St Columb Major\, TR9 6AE
 DESCRIPTION:Who it's for: Everyone\nCost: Free (voucher needed)\nHow to joi
  n: Referral needed\nThe source doesn't say whether this runs in school hol
  idays. Check with the venue.\nSource: https://newquay.foodbank.org.uk/loca
- tions/\nLast checked: 16 Nov 2026
+ tions/\nLast checked: 15 Dec 2026
 URL:https://newquay.foodbank.org.uk/locations/
 END:VEVENT
 END:VCALENDAR

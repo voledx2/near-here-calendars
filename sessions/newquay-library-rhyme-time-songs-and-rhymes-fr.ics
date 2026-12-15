@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-rhyme-time-songs-and-rhymes-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Rhyme Time (songs and rhymes)
 DTSTART;TZID=Europe/London:20261218T103000
 DTEND;TZID=Europe/London:20261218T110000
@@ -37,9 +37,9 @@ LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Families and under 5s\nCost: Not stated\nHow to j
  oin: Just turn up\nThe source doesn't say whether this runs in school holi
  days. Check with the venue.\nSource: https://www.cornwall.gov.uk/libraries
- -museums-and-archives/libraries/your-local-library/newquay-library-and-inf
- ormation-service/\nLast checked: 04 Nov 2026
+ -museums-and-archives/libraries/your-local-library/newquay-library-and-vis
+ itor-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 END:VCALENDAR

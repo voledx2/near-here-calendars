@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-tu@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Lego Club (4-11 years)
 DTSTART;TZID=Europe/London:20261215T153000
 DTEND;TZID=Europe/London:20261215T163000
@@ -35,14 +35,14 @@ LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Children and teens\nCost: Not stated\nHow to join
  : Just turn up\nThe source doesn't say whether this runs in school holiday
  s. Check with the venue.\nSource: https://www.cornwall.gov.uk/libraries-mu
- seums-and-archives/libraries/your-local-library/newquay-library-and-inform
- ation-service/\nLast checked: 04 Nov 2026
+ seums-and-archives/libraries/your-local-library/newquay-library-and-visito
+ r-information-service/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t3@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270109T140000
 DTEND;TZID=Europe/London:20270109T150000
@@ -50,14 +50,14 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270212T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
   turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-information-service/\n
- Last checked: 04 Nov 2026
+ es/libraries/your-local-library/newquay-library-and-visitor-information-se
+ rvice/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t4@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270227T140000
 DTEND;TZID=Europe/London:20270227T150000
@@ -65,14 +65,14 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270325T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
   turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-information-service/\n
- Last checked: 04 Nov 2026
+ es/libraries/your-local-library/newquay-library-and-visitor-information-se
+ rvice/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t5@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270417T140000
 DTEND;TZID=Europe/London:20270417T150000
@@ -80,14 +80,14 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270528T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
   turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-information-service/\n
- Last checked: 04 Nov 2026
+ es/libraries/your-local-library/newquay-library-and-visitor-information-se
+ rvice/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t6@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270612T140000
 DTEND;TZID=Europe/London:20270612T150000
@@ -95,24 +95,26 @@ RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
 DESCRIPTION:Who it's for: Children and teens\nCost: Free\nHow to join: Just
   turn up\nSource: https://www.cornwall.gov.uk/libraries-museums-and-archiv
- es/libraries/your-local-library/newquay-library-and-information-service/\n
- Last checked: 04 Nov 2026
+ es/libraries/your-local-library/newquay-library-and-visitor-information-se
+ rvice/\nLast checked: 15 Dec 2026
 URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
- ur-local-library/newquay-library-and-information-service/
+ ur-local-library/newquay-library-and-visitor-information-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-elevate-youth-theatre-mo@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:Elevate Youth Theatre
 DTSTART;TZID=Europe/London:20261221T161500
 DTEND;TZID=Europe/London:20261221T181500
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270723T235959Z
+EXDATE;TZID=Europe/London:20261221T161500
+EXDATE;TZID=Europe/London:20261228T161500
 LOCATION:The Oasis (Newquay Methodist Church)\, 14 Pargolla Road\, Newquay\
  , TR7 1RW
 DESCRIPTION:Who it's for: Children and teens\nCost: Not stated\nHow to join
  : Not stated\nThe source doesn't say whether this runs in school holidays.
   Check with the venue.\nSource: https://newquaymethodist.org/\nLast checke
- d: 16 Nov 2026
+ d: 15 Dec 2026
 URL:https://newquaymethodist.org/
 END:VEVENT
 END:VCALENDAR

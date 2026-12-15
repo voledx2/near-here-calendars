@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:st-columb-minor-institute-u3a-play-reading-fr@near-here
-DTSTAMP:20261215T165406Z
+DTSTAMP:20261215T170727Z
 SUMMARY:u3a Play Reading
 DTSTART;TZID=Europe/London:20261225T133000
 DTEND;TZID=Europe/London:20261225T160000
@@ -37,7 +37,7 @@ LOCATION:St Columb Minor Institute\, St Columb Minor
 DESCRIPTION:Who it's for: Older people\nCost: u3a membership\nHow to join: 
  Book ahead\nThe source doesn't say whether this runs in school holidays. C
  heck with the venue.\nSource: https://newquay.u3asite.uk/groups-weekly-sch
- edule/\nLast checked: 16 Nov 2026
+ edule/\nLast checked: 15 Dec 2026
 URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 END:VCALENDAR
