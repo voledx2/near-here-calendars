@@ -16,7 +16,7 @@ Sessions with a FABRIC category: 43 of 43
 New sessions (added in the last 28 days) on the calendars: 1
 Areas with no sessions listed: Pentire, Porth, Quintrell Downs
 FABRIC categories with no sessions listed: Park & Green Space, Charity & Social Enterprise, Environment, Business
-Source pages watched: 6 (1 changed tonight, 5 unchanged)
+Source pages watched: 6 (1 changed tonight, 2 could not be read, 3 unchanged)
 Rows to re-check because their source page changed: 0
 Feeds written:
   crantock-everything.ics  (2 calendar series)

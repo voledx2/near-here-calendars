@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-story-time-stories-rhymes-and-crafts-tu@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Story-Time (stories\, rhymes and crafts)
 DTSTART;TZID=Europe/London:20261222T100000
 DTEND;TZID=Europe/London:20261222T103000
@@ -42,7 +42,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-tu@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Lego Club (4-11 years)
 DTSTART;TZID=Europe/London:20261222T153000
 DTEND;TZID=Europe/London:20261222T163000
@@ -58,7 +58,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-rhyme-time-songs-and-rhymes-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Rhyme Time (songs and rhymes)
 DTSTART;TZID=Europe/London:20261218T103000
 DTEND;TZID=Europe/London:20261218T110000
@@ -76,7 +76,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-chess-club-free-tuition-sa@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Chess Club (free tuition)
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T120000
@@ -92,7 +92,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-board-games-sa@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Board games
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T160000
@@ -108,7 +108,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-crochet-club-12-years-plus-sa@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Crochet Club (12 years plus)
 DTSTART;TZID=Europe/London:20261219T150000
 DTEND;TZID=Europe/London:20261219T160000
@@ -124,7 +124,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t3@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270109T140000
 DTEND;TZID=Europe/London:20270109T150000
@@ -139,7 +139,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t4@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270227T140000
 DTEND;TZID=Europe/London:20270227T150000
@@ -154,7 +154,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t5@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270417T140000
 DTEND;TZID=Europe/London:20270417T150000
@@ -169,7 +169,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-lego-club-4-11-years-saturday-sa-t6@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Lego Club (4-11 years\, Saturday)
 DTSTART;TZID=Europe/London:20270612T140000
 DTEND;TZID=Europe/London:20270612T150000
@@ -184,7 +184,7 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-book-club-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Book Club
 DTSTART;TZID=Europe/London:20261225T143000
 DTEND;TZID=Europe/London:20261225T153000
@@ -200,7 +200,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-lanherne-u3a-bridge-wednesday-we@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Bridge (Wednesday)
 DTSTART;TZID=Europe/London:20261216T140000
 DTEND;TZID=Europe/London:20261216T160000
@@ -214,7 +214,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:sandy-lodge-hotel-u3a-bridge-friday-evening-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Bridge (Friday evening)
 DTSTART;TZID=Europe/London:20261218T183000
 DTEND;TZID=Europe/London:20261218T203000
@@ -230,7 +230,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-1st-friday-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Chess (1st Friday)
 DTSTART;TZID=Europe/London:20270101T123000
 DTEND;TZID=Europe/London:20270101T143000
@@ -245,7 +245,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-u3a-chess-3rd-friday-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Chess (3rd Friday)
 DTSTART;TZID=Europe/London:20261218T123000
 DTEND;TZID=Europe/London:20261218T143000
@@ -261,7 +261,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-fort-inn-u3a-sunday-lunch-su@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Sunday Lunch
 DTSTART;TZID=Europe/London:20261220T120000
 DTEND;TZID=Europe/London:20261220T140000
@@ -275,7 +275,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-beginners-th@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Yoga Beginners
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T110000
@@ -290,7 +290,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:heron-centre-u3a-yoga-improvers-th@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:u3a Yoga Improvers
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T120000
@@ -305,7 +305,7 @@ URL:https://newquay.u3asite.uk/groups-weekly-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-technology-and-tea-tu@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Technology and Tea
 DTSTART;TZID=Europe/London:20261222T100000
 DTEND;TZID=Europe/London:20261222T110000
@@ -324,7 +324,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-knit-and-natter-tu@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Knit and Natter
 DTSTART;TZID=Europe/London:20261222T130000
 DTEND;TZID=Europe/London:20261222T143000
@@ -343,7 +343,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-memory-hub-th@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Memory Hub
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T113000
@@ -362,7 +362,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-friday-club-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Friday Club
 DTSTART;TZID=Europe/London:20261218T100000
 DTEND;TZID=Europe/London:20261218T140000
@@ -384,7 +384,7 @@ URL:https://www.ageuk.org.uk/bp-assets/globalassets/cornwall--the-isles-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:govenek-community-hub-age-uk-cornwall-happy-voices-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Happy Voices
 DTSTART;TZID=Europe/London:20261218T130000
 DTEND;TZID=Europe/London:20261218T140000
@@ -406,7 +406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr@near-h
  ere
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Newquay Foodbank (St Michael's)
 DTSTART;TZID=Europe/London:20261218T113000
 DTEND;TZID=Europe/London:20261218T140000
@@ -423,7 +423,7 @@ URL:https://newquay.foodbank.org.uk/locations/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-elevate-youth-theatre-mo@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Elevate Youth Theatre
 DTSTART;TZID=Europe/London:20261221T161500
 DTEND;TZID=Europe/London:20261221T181500
@@ -441,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-georgia-s-voice-mental-health-suppor
  t-group-mo@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Georgia's Voice (mental health support group)
 DTSTART;TZID=Europe/London:20261221T183000
 DTEND;TZID=Europe/London:20261221T200000
@@ -457,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-tuesday-tu@near-he
  re
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Community Showers (Tuesday)
 DTSTART;TZID=Europe/London:20261222T140000
 DTEND;TZID=Europe/London:20261222T150000
@@ -473,7 +473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-thursday-th@near-h
  ere
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Community Showers (Thursday)
 DTSTART;TZID=Europe/London:20261217T113000
 DTEND;TZID=Europe/London:20261217T123000
@@ -488,7 +488,7 @@ URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-memory-cafe-th@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Memory Cafe
 DTSTART;TZID=Europe/London:20261217T140000
 DTEND;TZID=Europe/London:20261217T160000
@@ -503,7 +503,7 @@ URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-fellowship-friday-fr@near-here
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Fellowship Friday
 DTSTART;TZID=Europe/London:20270108T190000
 DTEND;TZID=Europe/London:20270108T210000
@@ -519,7 +519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-newquay-afternoon-singers-th@near-he
  re
-DTSTAMP:20261216T125319Z
+DTSTAMP:20261216T132627Z
 SUMMARY:Newquay Afternoon Singers
 DTSTART;TZID=Europe/London:20261217T110000
 DTEND;TZID=Europe/London:20261217T130000
