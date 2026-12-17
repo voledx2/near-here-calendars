@@ -1,4 +1,4 @@
-Near Here builder v0.8 - build date 2026-12-16
+Near Here builder v0.8 - build date 2026-12-17
 Calendars run until: 23 Jul 2027
 Sessions in the sheet (not paused): 43 from 6 sources
 Published to calendars: 33
@@ -6,7 +6,7 @@ Held back for fixing: 10 (11 problems)
 Venue and area warnings: 1 (postcodes checked with postcodes.io)
 Field completeness (10 key fields, 'Not stated' counts as missing): 97%
 Sessions where term-time is known (Yes/No): 4 of 43
-Sessions verified in the last 30 days: 43 of 43
+Sessions verified in the last 30 days: 38 of 43
 Zones with live calendars: Crantock, St Columb Minor, Town centre
 Closure dates applied to all sessions: 25 Dec 2026, 01 Jan 2027
 Areas placed on the map for the postcode finder: 6 of 6
@@ -16,7 +16,7 @@ Sessions with a FABRIC category: 43 of 43
 New sessions (added in the last 28 days) on the calendars: 1
 Areas with no sessions listed: Pentire, Porth, Quintrell Downs
 FABRIC categories with no sessions listed: Park & Green Space, Charity & Social Enterprise, Environment, Business
-Source pages watched: 6 (1 changed tonight, 2 could not be read, 3 unchanged)
+Source pages watched: 6 (1 changed tonight, 5 unchanged)
 Rows to re-check because their source page changed: 0
 Feeds written:
   crantock-everything.ics  (2 calendar series)
