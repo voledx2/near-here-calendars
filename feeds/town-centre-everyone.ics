@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:newquay-library-chess-club-free-tuition-sa@near-here
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Chess Club (free tuition)
-DTSTART;TZID=Europe/London:20261219T100000
-DTEND;TZID=Europe/London:20261219T120000
+DTSTART;TZID=Europe/London:20261226T100000
+DTEND;TZID=Europe/London:20261226T120000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261226T100000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
@@ -42,10 +42,10 @@ URL:https://www.cornwall.gov.uk/libraries-museums-and-archives/libraries/yo
 END:VEVENT
 BEGIN:VEVENT
 UID:newquay-library-board-games-sa@near-here
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Board games
-DTSTART;TZID=Europe/London:20261219T100000
-DTEND;TZID=Europe/London:20261219T160000
+DTSTART;TZID=Europe/London:20261226T100000
+DTEND;TZID=Europe/London:20261226T160000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270723T235959Z
 EXDATE;TZID=Europe/London:20261226T100000
 LOCATION:Newquay Library\, Marcus Hill\, Newquay\, TR7 1BD
@@ -59,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-michael-the-archangel-church-newquay-foodbank-st-michael-s-fr@near-h
  ere
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Newquay Foodbank (St Michael's)
 DTSTART;TZID=Europe/London:20261225T113000
 DTEND;TZID=Europe/London:20261225T140000
@@ -77,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-tuesday-tu@near-he
  re
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Community Showers (Tuesday)
 DTSTART;TZID=Europe/London:20261222T140000
 DTEND;TZID=Europe/London:20261222T150000
@@ -93,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-community-showers-thursday-th@near-h
  ere
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Community Showers (Thursday)
 DTSTART;TZID=Europe/London:20261224T113000
 DTEND;TZID=Europe/London:20261224T123000
@@ -108,7 +108,7 @@ URL:https://newquaymethodist.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-fellowship-friday-fr@near-here
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Fellowship Friday
 DTSTART;TZID=Europe/London:20270108T190000
 DTEND;TZID=Europe/London:20270108T210000
@@ -124,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-newquay-afternoon-singers-th@near-he
  re
-DTSTAMP:20261219T075100Z
+DTSTAMP:20261220T080327Z
 SUMMARY:Newquay Afternoon Singers
 DTSTART;TZID=Europe/London:20261224T110000
 DTEND;TZID=Europe/London:20261224T130000
