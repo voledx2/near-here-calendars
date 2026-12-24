@@ -1,4 +1,4 @@
-Near Here builder v0.8 - build date 2026-12-23
+Near Here builder v0.8 - build date 2026-12-24
 Calendars run until: 23 Jul 2027
 Sessions in the sheet (not paused): 43 from 6 sources
 Published to calendars: 33
