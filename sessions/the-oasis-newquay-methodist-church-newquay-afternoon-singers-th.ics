@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:the-oasis-newquay-methodist-church-newquay-afternoon-singers-th@near-he
  re
-DTSTAMP:20270101T094257Z
+DTSTAMP:20270102T090427Z
 SUMMARY:Newquay Afternoon Singers
 DTSTART;TZID=Europe/London:20270107T110000
 DTEND;TZID=Europe/London:20270107T130000
